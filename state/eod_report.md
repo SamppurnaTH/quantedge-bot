@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-11-27 11:56_
+_Generated: 2026-11-30 13:13_
 
 ---
 
@@ -7,31 +7,31 @@ _Generated: 2026-11-27 11:56_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -1.07% | -0.17% | RANGE-BOUND |
-| **Bank Nifty** | -0.78% | — | — |
+| **Nifty 50** | +2.12% | +0.70% | STRONG CLOSE |
+| **Bank Nifty** | +2.77% | — | — |
 
-- **Structural Summary:** *Price trading in a narrow range.*
-- **Advances:** 8 symbols  |  **Declines:** 40 symbols  |  **A/D Ratio:** 0.20
+- **Structural Summary:** *Institutional buying likely continued aggressively into the market close.*
+- **Advances:** 40 symbols  |  **Declines:** 8 symbols  |  **A/D Ratio:** 5.00
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✓ Directional Bias: Predicted BEARISH, Market closed BEARISH (Nifty -1.07%)
-- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-DOWN (-0.17%)
+- ✗ Directional Bias: Predicted WEAK BEARISH, Market closed BULLISH (Nifty +2.12%)
+- ✗ Opening Gap: Predicted Mild Gap Down / Flat, Actual open was GAP-UP (+0.70%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
-- Today's Actual Nifty Change: -1.07%
+- Yesterday's Forecast: *Bearish to Neutral Distribution Bias*
+- Today's Actual Nifty Change: +2.12%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
-- **Breadth:** Advances/Declines stood at 8/40 with an A/D Ratio of 0.20.
-- **Smart Money:** Unusual volume detected in ADANIPORTS.NS.
-- **Weakness:** Breakout failures occurred in none.
+- **Price Action:** Market closed with a STRONG CLOSE. Institutional buying likely continued aggressively into the market close.
+- **Breadth:** Advances/Declines stood at 40/8 with an A/D Ratio of 5.00.
+- **Smart Money:** Unusual volume detected in ADANIENT.NS, ASIANPAINT.NS, BPCL.NS, BRITANNIA.NS, CIPLA.NS, EICHERMOT.NS, HINDUNILVR.NS, JSWSTEEL.NS, NTPC.NS, POWERGRID.NS, TATACONSUM.NS.
+- **Weakness:** Breakout failures occurred in ADANIENT.NS, APOLLOHOSP.NS, ASIANPAINT.NS.
 
 ---
 
@@ -39,17 +39,14 @@ _Generated: 2026-11-27 11:56_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HDFCBANK.NS** | SELL | ₹846.20 | ₹857.25 | +1.31% | +0.00R |
-| **HINDUNILVR.NS** | SELL | ₹2141.80 | ₹2117.20 | -1.15% | +0.00R |
-| **SBIN.NS** | SELL | ₹1138.15 | ₹1123.90 | -1.25% | +0.00R |
-| **DIVISLAB.NS** | SELL | ₹11716.50 | ₹11560.00 | -1.34% | +0.00R |
-| **ITC.NS** | SELL | ₹309.25 | ₹304.70 | -1.47% | +0.00R |
-| **KOTAKBANK.NS** | SELL | ₹509.00 | ₹500.00 | -1.77% | +0.00R |
-| **APOLLOHOSP.NS** | SELL | ₹9300.00 | ₹9128.00 | -1.85% | +0.00R |
-| **TATACONSUM.NS** | SELL | ₹1185.80 | ₹1155.00 | -2.60% | +0.00R |
-| **ICICIBANK.NS** | SELL | ₹1640.00 | ₹1593.40 | -2.84% | +0.00R |
-| **MARUTI.NS** | SELL | ₹14200.00 | ₹13765.00 | -3.06% | +0.00R |
-| **EICHERMOT.NS** | SELL | ₹8336.00 | ₹8003.50 | -3.99% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹11631.00 | ₹12158.50 | +4.54% | +0.00R |
+| **SBIN.NS** | SELL | ₹1136.65 | ₹1164.50 | +2.45% | +0.00R |
+| **HDFCBANK.NS** | SELL | ₹862.00 | ₹874.30 | +1.43% | +0.00R |
+| **ITC.NS** | SELL | ₹307.00 | ₹310.55 | +1.16% | +0.00R |
+| **KOTAKBANK.NS** | SELL | ₹509.95 | ₹511.55 | +0.31% | +0.00R |
+| **RELIANCE.NS** | SELL | ₹1396.20 | ₹1383.40 | -0.92% | +0.00R |
+| **MARUTI.NS** | SELL | ₹14015.00 | ₹13880.00 | -0.96% | +0.00R |
+| **TCS.NS** | SELL | ₹2640.30 | ₹2600.20 | -1.52% | +0.00R |
 
 ---
 
@@ -67,12 +64,12 @@ _Generated: 2026-11-27 11:56_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Bearish to Neutral Distribution Bias**
+> **Bullish Continuation Likelihood Elevated**
 
-*Mild selling pressure indicates a softer tone, likely consolidating unless new institutional support materializes.*
+*Technical metrics indicate positive upward momentum has a high probability of follow-through, though opening prints remain subject to global indices.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **28.2%** |
-| 🟡 Sideways / Range-Bound | **26.7%** |
-| 🔴 Bearish Continuation | **45.1%** |
+| 🟢 Bullish Continuation | **55.3%** |
+| 🟡 Sideways / Range-Bound | **24.2%** |
+| 🔴 Bearish Continuation | **20.5%** |

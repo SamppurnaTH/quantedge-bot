@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "market_regime": "STRONG_TREND_UP",
   "risk_level": "HIGH",
-  "breadth_score": 16,
+  "breadth_score": 83,
   "volatility_state": "HIGH_VOLATILITY",
   "sector_leaders": [
     "IT",
-    "FMCG"
+    "Pharma"
   ],
   "sector_laggards": [
-    "Metals",
-    "Telecom"
+    "Telecom",
+    "Metals"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.45,
-    "sideways": 0.27,
-    "bullish": 0.28
+    "bearish": 0.2,
+    "sideways": 0.24,
+    "bullish": 0.55
   }
 }

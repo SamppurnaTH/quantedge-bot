@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-07-13",
-    "forecast": "Range-Bound Consolidation Likelihood Elevated",
-    "narrative": "Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.",
-    "probs": {
-      "BULLISH": 28.2,
-      "RANGE": 34.5,
-      "BEARISH": 37.3
-    },
-    "actual_change": -0.66,
-    "result": "FAILED",
-    "gap_match": false,
-    "breadth_match": false,
-    "scored_at": "2026-07-14 11:20"
-  },
-  {
     "date": "2026-07-14",
     "forecast": "Bearish to Neutral Distribution Bias",
     "narrative": "Mild selling pressure indicates a softer tone, likely consolidating unless new institutional support materializes.",
@@ -1492,6 +1477,21 @@
       "BULLISH": 28.2,
       "RANGE": 26.7,
       "BEARISH": 45.1
+    },
+    "actual_change": 2.12,
+    "result": "FAILED",
+    "gap_match": false,
+    "breadth_match": false,
+    "scored_at": "2026-11-30 13:13"
+  },
+  {
+    "date": "2026-11-30",
+    "forecast": "Bullish Continuation Likelihood Elevated",
+    "narrative": "Technical metrics indicate positive upward momentum has a high probability of follow-through, though opening prints remain subject to global indices.",
+    "probs": {
+      "BULLISH": 55.3,
+      "RANGE": 24.2,
+      "BEARISH": 20.5
     }
   }
 ]

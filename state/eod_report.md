@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-11-30 13:13_
+_Generated: 2026-12-02 08:24_
 
 ---
 
@@ -7,31 +7,31 @@ _Generated: 2026-11-30 13:13_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | +2.12% | +0.70% | STRONG CLOSE |
-| **Bank Nifty** | +2.77% | — | — |
+| **Nifty 50** | -0.98% | -0.45% | RANGE-BOUND |
+| **Bank Nifty** | -0.96% | — | — |
 
-- **Structural Summary:** *Institutional buying likely continued aggressively into the market close.*
-- **Advances:** 40 symbols  |  **Declines:** 8 symbols  |  **A/D Ratio:** 5.00
+- **Structural Summary:** *Price trading in a narrow range.*
+- **Advances:** 17 symbols  |  **Declines:** 31 symbols  |  **A/D Ratio:** 0.55
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted WEAK BEARISH, Market closed BULLISH (Nifty +2.12%)
-- ✗ Opening Gap: Predicted Mild Gap Down / Flat, Actual open was GAP-UP (+0.70%)
+- ✗ Directional Bias: Predicted WEAK BULLISH, Market closed BEARISH (Nifty -0.98%)
+- ✗ Opening Gap: Predicted Mild Gap Up / Flat, Actual open was GAP-DOWN (-0.45%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Bearish to Neutral Distribution Bias*
-- Today's Actual Nifty Change: +2.12%
+- Yesterday's Forecast: *Bullish Continuation Likelihood Elevated*
+- Today's Actual Nifty Change: -0.98%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a STRONG CLOSE. Institutional buying likely continued aggressively into the market close.
-- **Breadth:** Advances/Declines stood at 40/8 with an A/D Ratio of 5.00.
-- **Smart Money:** Unusual volume detected in ADANIENT.NS, ASIANPAINT.NS, BPCL.NS, BRITANNIA.NS, CIPLA.NS, EICHERMOT.NS, HINDUNILVR.NS, JSWSTEEL.NS, NTPC.NS, POWERGRID.NS, TATACONSUM.NS.
-- **Weakness:** Breakout failures occurred in ADANIENT.NS, APOLLOHOSP.NS, ASIANPAINT.NS.
+- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
+- **Breadth:** Advances/Declines stood at 17/31 with an A/D Ratio of 0.55.
+- **Smart Money:** Unusual volume detected in ADANIENT.NS, ASIANPAINT.NS, BRITANNIA.NS, DRREDDY.NS, POWERGRID.NS.
+- **Weakness:** Breakout failures occurred in ADANIENT.NS, APOLLOHOSP.NS, ASIANPAINT.NS, DRREDDY.NS.
 
 ---
 
@@ -39,14 +39,12 @@ _Generated: 2026-11-30 13:13_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DIVISLAB.NS** | SELL | ₹11631.00 | ₹12158.50 | +4.54% | +0.00R |
-| **SBIN.NS** | SELL | ₹1136.65 | ₹1164.50 | +2.45% | +0.00R |
-| **HDFCBANK.NS** | SELL | ₹862.00 | ₹874.30 | +1.43% | +0.00R |
-| **ITC.NS** | SELL | ₹307.00 | ₹310.55 | +1.16% | +0.00R |
-| **KOTAKBANK.NS** | SELL | ₹509.95 | ₹511.55 | +0.31% | +0.00R |
-| **RELIANCE.NS** | SELL | ₹1396.20 | ₹1383.40 | -0.92% | +0.00R |
-| **MARUTI.NS** | SELL | ₹14015.00 | ₹13880.00 | -0.96% | +0.00R |
-| **TCS.NS** | SELL | ₹2640.30 | ₹2600.20 | -1.52% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹12158.50 | ₹12158.50 | +0.00% | +0.00R |
+| **HDFCBANK.NS** | SELL | ₹874.30 | ₹868.05 | -0.71% | +0.00R |
+| **ITC.NS** | SELL | ₹310.55 | ₹308.25 | -0.74% | +0.00R |
+| **ICICIBANK.NS** | SELL | ₹1685.10 | ₹1646.00 | -2.32% | +0.00R |
+| **SBIN.NS** | SELL | ₹1164.50 | ₹1135.70 | -2.47% | +0.00R |
+| **SUNPHARMA.NS** | SELL | ₹1970.00 | ₹1913.40 | -2.87% | +0.00R |
 
 ---
 
@@ -64,12 +62,12 @@ _Generated: 2026-11-30 13:13_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Bullish Continuation Likelihood Elevated**
+> **Range-Bound Consolidation Likelihood Elevated**
 
-*Technical metrics indicate positive upward momentum has a high probability of follow-through, though opening prints remain subject to global indices.*
+*Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **55.3%** |
-| 🟡 Sideways / Range-Bound | **24.2%** |
-| 🔴 Bearish Continuation | **20.5%** |
+| 🟢 Bullish Continuation | **35.7%** |
+| 🟡 Sideways / Range-Bound | **24.5%** |
+| 🔴 Bearish Continuation | **39.8%** |

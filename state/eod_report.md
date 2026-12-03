@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-02 08:24_
+_Generated: 2026-12-03 13:02_
 
 ---
 
@@ -7,31 +7,31 @@ _Generated: 2026-12-02 08:24_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.98% | -0.45% | RANGE-BOUND |
-| **Bank Nifty** | -0.96% | — | — |
+| **Nifty 50** | -0.08% | +0.43% | RANGE-BOUND |
+| **Bank Nifty** | -0.80% | — | — |
 
 - **Structural Summary:** *Price trading in a narrow range.*
-- **Advances:** 17 symbols  |  **Declines:** 31 symbols  |  **A/D Ratio:** 0.55
+- **Advances:** 21 symbols  |  **Declines:** 27 symbols  |  **A/D Ratio:** 0.78
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted WEAK BULLISH, Market closed BEARISH (Nifty -0.98%)
-- ✗ Opening Gap: Predicted Mild Gap Up / Flat, Actual open was GAP-DOWN (-0.45%)
+- ✗ Directional Bias: Predicted BEARISH, Market closed NEUTRAL (Nifty -0.08%)
+- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-UP (+0.43%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Bullish Continuation Likelihood Elevated*
-- Today's Actual Nifty Change: -0.98%
+- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
+- Today's Actual Nifty Change: -0.08%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
 - **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
-- **Breadth:** Advances/Declines stood at 17/31 with an A/D Ratio of 0.55.
-- **Smart Money:** Unusual volume detected in ADANIENT.NS, ASIANPAINT.NS, BRITANNIA.NS, DRREDDY.NS, POWERGRID.NS.
-- **Weakness:** Breakout failures occurred in ADANIENT.NS, APOLLOHOSP.NS, ASIANPAINT.NS, DRREDDY.NS.
+- **Breadth:** Advances/Declines stood at 21/27 with an A/D Ratio of 0.78.
+- **Smart Money:** Unusual volume detected in CIPLA.NS.
+- **Weakness:** Breakout failures occurred in RELIANCE.NS.
 
 ---
 
@@ -39,12 +39,11 @@ _Generated: 2026-12-02 08:24_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DIVISLAB.NS** | SELL | ₹12158.50 | ₹12158.50 | +0.00% | +0.00R |
-| **HDFCBANK.NS** | SELL | ₹874.30 | ₹868.05 | -0.71% | +0.00R |
-| **ITC.NS** | SELL | ₹310.55 | ₹308.25 | -0.74% | +0.00R |
-| **ICICIBANK.NS** | SELL | ₹1685.10 | ₹1646.00 | -2.32% | +0.00R |
-| **SBIN.NS** | SELL | ₹1164.50 | ₹1135.70 | -2.47% | +0.00R |
-| **SUNPHARMA.NS** | SELL | ₹1970.00 | ₹1913.40 | -2.87% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹12134.00 | ₹12681.00 | +4.51% | +0.00R |
+| **HINDUNILVR.NS** | SELL | ₹2176.00 | ₹2167.40 | -0.40% | +0.00R |
+| **KOTAKBANK.NS** | SELL | ₹519.70 | ₹517.35 | -0.45% | +0.00R |
+| **HDFCBANK.NS** | SELL | ₹868.05 | ₹862.00 | -0.70% | +0.00R |
+| **ITC.NS** | SELL | ₹308.25 | ₹299.00 | -3.00% | +0.00R |
 
 ---
 
@@ -68,6 +67,6 @@ _Generated: 2026-12-02 08:24_
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **35.7%** |
-| 🟡 Sideways / Range-Bound | **24.5%** |
-| 🔴 Bearish Continuation | **39.8%** |
+| 🟢 Bullish Continuation | **41.4%** |
+| 🟡 Sideways / Range-Bound | **25.7%** |
+| 🔴 Bearish Continuation | **32.9%** |

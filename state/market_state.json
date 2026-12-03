@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "market_regime": "STRONG_TREND_UP",
   "risk_level": "MEDIUM",
-  "breadth_score": 35,
+  "breadth_score": 43,
   "volatility_state": "NORMAL",
   "sector_leaders": [
-    "IT",
-    "Pharma"
+    "Pharma",
+    "Agro"
   ],
   "sector_laggards": [
-    "Telecom",
-    "Auto"
+    "Auto",
+    "IT"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.4,
-    "sideways": 0.24,
-    "bullish": 0.36
+    "bearish": 0.33,
+    "sideways": 0.26,
+    "bullish": 0.41
   }
 }

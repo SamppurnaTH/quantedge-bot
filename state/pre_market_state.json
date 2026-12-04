@@ -1,73 +1,65 @@
 {
   "cycle": "PRE-MARKET",
-  "timestamp": "2026-12-04 04:01",
+  "timestamp": "2026-12-04 19:32",
   "global_snapshot": [
     {
       "name": "US (S&P 500)",
       "ticker": "^GSPC",
-      "value": 7405.98,
-      "change": 0.06,
-      "impact": "NEUTRAL",
-      "impact_text": "No major impact"
+      "value": 7309.7,
+      "change": -1.3,
+      "impact": "BEARISH",
+      "impact_text": "bearish pressure"
     },
     {
       "name": "US (Nasdaq)",
       "ticker": "^IXIC",
-      "value": 24773.02,
-      "change": 0.34,
-      "impact": "NEUTRAL",
-      "impact_text": "No major impact"
+      "value": 24243.71,
+      "change": -2.14,
+      "impact": "BEARISH",
+      "impact_text": "bearish pressure"
     },
     {
       "name": "VIX (Volatility)",
       "ticker": "^VIX",
-      "value": 18.46,
-      "change": 0.44,
-      "impact": "NEUTRAL",
-      "impact_text": "No major impact"
+      "value": 20.41,
+      "change": 10.56,
+      "impact": "BEARISH",
+      "impact_text": "volatility expansion"
     },
     {
       "name": "Crude Oil",
       "ticker": "CL=F",
-      "value": 83.68,
-      "change": -3.81,
-      "impact": "BULLISH",
-      "impact_text": "softening crude oil / supportive"
+      "value": 83.18,
+      "change": -1.4,
+      "impact": "NEUTRAL",
+      "impact_text": "No major impact"
     },
     {
       "name": "Dollar Index",
       "ticker": "DX-Y.NYB",
-      "value": 105.06,
-      "change": 0.21,
+      "value": 104.91,
+      "change": -0.12,
       "impact": "BEARISH",
       "impact_text": "pressure on emerging markets"
     },
     {
       "name": "Bond Yields (10Y)",
       "ticker": "^TNX",
-      "value": 5.08,
-      "change": -0.0,
+      "value": 5.02,
+      "change": -1.1,
       "impact": "NEUTRAL",
       "impact_text": "No major impact"
-    },
-    {
-      "name": "Japan (Nikkei 225)",
-      "ticker": "^N225",
-      "value": 60495.22,
-      "change": -1.81,
-      "impact": "BEARISH",
-      "impact_text": "bearish pressure"
     }
   ],
   "opening_bias": "BEARISH",
-  "confidence_pct": 78,
+  "confidence_pct": 100,
   "gap_probability": "High Gap Down Probability",
   "risk_level": "HIGH",
   "market_regime": "STRONG_TREND_UP",
   "sector_rankings": [
     {
       "sector": "Pharma",
-      "strength": 1.61,
+      "strength": 2.38,
       "status": "STRONG"
     },
     {
@@ -91,13 +83,13 @@
       "status": "WEAK"
     },
     {
-      "sector": "NBFC",
-      "strength": -1.64,
+      "sector": "Consumer",
+      "strength": -1.79,
       "status": "WEAK"
     },
     {
-      "sector": "Consumer",
-      "strength": -1.79,
+      "sector": "NBFC",
+      "strength": -1.91,
       "status": "WEAK"
     },
     {
@@ -111,13 +103,13 @@
       "status": "WEAK"
     },
     {
-      "sector": "IT",
-      "strength": -4.1,
+      "sector": "Auto",
+      "strength": -3.92,
       "status": "WEAK"
     },
     {
-      "sector": "Auto",
-      "strength": -4.37,
+      "sector": "IT",
+      "strength": -4.1,
       "status": "WEAK"
     }
   ],
@@ -199,86 +191,6 @@
         "volume_spike": true,
         "pivot_high": 1471.9,
         "pivot_low": 1381.3
-      },
-      "learning_state": "NEW"
-    },
-    {
-      "symbol": "HEROMOTOCO.NS",
-      "date": "2026-12-02",
-      "close": 5352.0,
-      "rsi": 46.52,
-      "rsi_threshold": 30,
-      "ma_200": 5214.64,
-      "atr": 157.05,
-      "volume": 697723,
-      "volume_ma": 725023.0,
-      "vol_confirmed": false,
-      "pullback_pct": 7.55,
-      "score": 2,
-      "signal": "HOLD",
-      "trend": "UP",
-      "market_up": true,
-      "market_regime": "STRONG_TREND_UP",
-      "stock_regime": "WEAK_TREND_UP",
-      "stock_slope": 0.00136,
-      "stock_atr_ratio": 1.14,
-      "regime": "WEAK_TREND_UP",
-      "regime_emoji": "\ud83d\udcc8",
-      "size_multiplier": 0.5,
-      "min_score_req": 3,
-      "risk_report": {
-        "approved": false,
-        "reason": "Signal is HOLD, not BUY."
-      },
-      "rank_key": 39.209999999999994,
-      "confidence_score": 68,
-      "calibrated_prob": 48.8,
-      "expectancy_r": 0.324,
-      "expectancy_lower_r": 0.1448,
-      "edge_evidence": "none",
-      "edge_n": 0.0,
-      "pros": [
-        "\u2713 Institutional Liquidity: High dollar volume (\u20b9388.0 Cr/day) ensures low slippage",
-        "\u2713 Signal quality weighted because trend direction and volume confirmation carry highest weights (60% combined) under strong index trend conditions.",
-        "\u2713 Buy Concurrence: Stock (WEAK_TREND_UP) and Index both allow long positions",
-        "\u2713 Long-term Health: Trading above its structural 200-day SMA",
-        "\u2713 Powerful Momentum: ADX trend strength is robust (26.6)",
-        "\u2713 Stable Volatility: ATR ratio is in the optimal band (1.14)",
-        "\u2713 Deep Pullback: Fell 7.5% from recent peak, offering a discount",
-        "\u2713 Historical win rate for this setup: 48.8% (2R target \u2192 break-even \u2248 33% before costs)"
-      ],
-      "cons": [
-        "\u2717 Thin Volume: Volume is only 0.96x average (unsupported rally)",
-        "\u2717 No historical evidence yet for this setup (learning journal empty)"
-      ],
-      "pattern_key": "WEAK_TREND_UP|RSI<50|S2|RISING|NOCNDLE|NOSUPP|NOSPK",
-      "pattern_snapshot": {
-        "support_levels": [
-          4832.91,
-          4869.87,
-          5166.0
-        ],
-        "resistance_levels": [
-          4999.86,
-          5065.49,
-          5379.37
-        ],
-        "near_support": null,
-        "near_resistance": 5379.37,
-        "trend_channel": "RISING",
-        "trend_strength": "STRONG",
-        "adx_value": 26.58,
-        "momentum": "BEARISH",
-        "macd_hist": -8.142,
-        "bb_overbought": false,
-        "bb_oversold": false,
-        "channel_slope": 0.002529,
-        "channel_r2": 0.248,
-        "candlestick": [],
-        "rsi_divergence": null,
-        "volume_spike": false,
-        "pivot_high": 5848.0,
-        "pivot_low": 5202.5
       },
       "learning_state": "NEW"
     },
@@ -449,31 +361,31 @@
     },
     {
       "symbol": "APOLLOHOSP.NS",
-      "date": "2026-12-02",
-      "close": 9108.0,
-      "rsi": 63.77,
+      "date": "2026-12-03",
+      "close": 9384.0,
+      "rsi": 70.21,
       "rsi_threshold": 30,
-      "ma_200": 8273.4,
-      "atr": 200.21,
-      "volume": 464191,
-      "volume_ma": 572981.0,
+      "ma_200": 8284.36,
+      "atr": 206.41,
+      "volume": 386989,
+      "volume_ma": 569212.0,
       "vol_confirmed": false,
-      "pullback_pct": 2.06,
+      "pullback_pct": 0.0,
       "score": 1,
-      "signal": "HOLD",
+      "signal": "SELL",
       "trend": "UP",
       "market_up": true,
       "market_regime": "STRONG_TREND_UP",
       "stock_regime": "WEAK_TREND_UP",
-      "stock_slope": 0.00083,
-      "stock_atr_ratio": 0.99,
+      "stock_slope": 0.00088,
+      "stock_atr_ratio": 1.02,
       "regime": "WEAK_TREND_UP",
       "regime_emoji": "\ud83d\udcc8",
       "size_multiplier": 0.5,
       "min_score_req": 3,
       "risk_report": {
         "approved": false,
-        "reason": "Signal is HOLD, not BUY."
+        "reason": "Signal is SELL, not BUY."
       },
       "rank_key": 33.24,
       "confidence_score": 68,
@@ -483,21 +395,20 @@
       "edge_evidence": "none",
       "edge_n": 0.0,
       "pros": [
-        "\u2713 Institutional Liquidity: High dollar volume (\u20b9521.9 Cr/day) ensures low slippage",
+        "\u2713 Institutional Liquidity: High dollar volume (\u20b9534.1 Cr/day) ensures low slippage",
         "\u2713 Signal quality weighted because trend direction and volume confirmation carry highest weights (60% combined) under strong index trend conditions.",
         "\u2713 Buy Concurrence: Stock (WEAK_TREND_UP) and Index both allow long positions",
         "\u2713 Long-term Health: Trading above its structural 200-day SMA",
-        "\u2713 Powerful Momentum: ADX trend strength is robust (65.8)",
-        "\u2713 Stable Volatility: ATR ratio is in the optimal band (0.99)",
-        "\u2713 Candlestick Trigger: Bullish 'BEARISH_ENGULFING' candle detected",
+        "\u2713 Powerful Momentum: ADX trend strength is robust (65.2)",
+        "\u2713 Stable Volatility: ATR ratio is in the optimal band (1.02)",
         "\u2713 Historical win rate for this setup: 44.3% (2R target \u2192 break-even \u2248 33% before costs)"
       ],
       "cons": [
-        "\u2717 Thin Volume: Volume is only 0.81x average (unsupported rally)",
+        "\u2717 Thin Volume: Volume is only 0.68x average (unsupported rally)",
         "\u2717 No historical evidence yet for this setup (learning journal empty)",
-        "\u2717 Shallow Dip: Pullback is only 2.1% (minor entry discount)"
+        "\u2717 Shallow Dip: Pullback is only 0.0% (minor entry discount)"
       ],
-      "pattern_key": "WEAK_TREND_UP|RSI<70|S1|RISING|NOCNDLE|NOSUPP|NOSPK",
+      "pattern_key": "WEAK_TREND_UP|RSI>=70|S1|RISING|BULLISH_ENGULFING|NOSUPP|NOSPK",
       "pattern_snapshot": {
         "support_levels": [
           7340.7,
@@ -513,16 +424,14 @@
         "near_resistance": null,
         "trend_channel": "RISING",
         "trend_strength": "STRONG",
-        "adx_value": 65.83,
+        "adx_value": 65.18,
         "momentum": "BULLISH",
-        "macd_hist": 18.8668,
+        "macd_hist": 25.3917,
         "bb_overbought": false,
         "bb_oversold": false,
-        "channel_slope": 0.005227,
-        "channel_r2": 0.786,
-        "candlestick": [
-          "BEARISH_ENGULFING"
-        ],
+        "channel_slope": 0.005275,
+        "channel_r2": 0.8,
+        "candlestick": [],
         "rsi_divergence": null,
         "volume_spike": false,
         "pivot_high": 9410.0,
@@ -692,25 +601,25 @@
       "learning_state": "NEW"
     },
     {
-      "symbol": "EICHERMOT.NS",
-      "date": "2026-12-02",
-      "close": 8100.0,
-      "rsi": 62.28,
+      "symbol": "HEROMOTOCO.NS",
+      "date": "2026-12-03",
+      "close": 5360.0,
+      "rsi": 46.88,
       "rsi_threshold": 30,
-      "ma_200": 7410.81,
-      "atr": 207.17,
-      "volume": 723174,
-      "volume_ma": 728603.0,
+      "ma_200": 5213.61,
+      "atr": 153.98,
+      "volume": 662735,
+      "volume_ma": 725346.0,
       "vol_confirmed": false,
-      "pullback_pct": 2.83,
-      "score": 1,
+      "pullback_pct": 7.41,
+      "score": 2,
       "signal": "HOLD",
       "trend": "UP",
       "market_up": true,
       "market_regime": "STRONG_TREND_UP",
       "stock_regime": "WEAK_TREND_UP",
-      "stock_slope": 0.00148,
-      "stock_atr_ratio": 1.27,
+      "stock_slope": 0.00103,
+      "stock_atr_ratio": 1.12,
       "regime": "WEAK_TREND_UP",
       "regime_emoji": "\ud83d\udcc8",
       "size_multiplier": 0.5,
@@ -727,50 +636,51 @@
       "edge_evidence": "none",
       "edge_n": 0.0,
       "pros": [
-        "\u2713 Institutional Liquidity: High dollar volume (\u20b9590.2 Cr/day) ensures low slippage",
+        "\u2713 Institutional Liquidity: High dollar volume (\u20b9388.8 Cr/day) ensures low slippage",
         "\u2713 Signal quality weighted because trend direction and volume confirmation carry highest weights (60% combined) under strong index trend conditions.",
         "\u2713 Buy Concurrence: Stock (WEAK_TREND_UP) and Index both allow long positions",
         "\u2713 Long-term Health: Trading above its structural 200-day SMA",
-        "\u2713 Powerful Momentum: ADX trend strength is robust (74.0)",
-        "\u2713 Stable Volatility: ATR ratio is in the optimal band (1.27)",
-        "\u2713 Candlestick Trigger: Bullish 'BULLISH_ENGULFING' candle detected",
+        "\u2713 Powerful Momentum: ADX trend strength is robust (25.5)",
+        "\u2713 Stable Volatility: ATR ratio is in the optimal band (1.12)",
+        "\u2713 Deep Pullback: Fell 7.4% from recent peak, offering a discount",
+        "\u2713 Support Cushion: Close is within 2% of the 10-day swing low",
+        "\u2713 Candlestick Trigger: Bullish 'BEARISH_ENGULFING' candle detected",
         "\u2713 Historical win rate for this setup: 44.3% (2R target \u2192 break-even \u2248 33% before costs)"
       ],
       "cons": [
-        "\u2717 Thin Volume: Volume is only 0.99x average (unsupported rally)",
-        "\u2717 No historical evidence yet for this setup (learning journal empty)",
-        "\u2717 Shallow Dip: Pullback is only 2.8% (minor entry discount)"
+        "\u2717 Thin Volume: Volume is only 0.91x average (unsupported rally)",
+        "\u2717 No historical evidence yet for this setup (learning journal empty)"
       ],
-      "pattern_key": "WEAK_TREND_UP|RSI<70|S1|RISING|NOCNDLE|NOSUPP|NOSPK",
+      "pattern_key": "WEAK_TREND_UP|RSI<50|S2|SIDEWAYS|NOCNDLE|SUPP|NOSPK",
       "pattern_snapshot": {
         "support_levels": [
-          6767.5,
-          6870.55,
-          6940.82
+          4832.91,
+          4869.87,
+          5166.0
         ],
         "resistance_levels": [
-          7358.44,
-          7363.89,
-          7394.07
+          4999.86,
+          5065.49,
+          5379.37
         ],
         "near_support": null,
-        "near_resistance": null,
-        "trend_channel": "RISING",
+        "near_resistance": 5379.37,
+        "trend_channel": "SIDEWAYS",
         "trend_strength": "STRONG",
-        "adx_value": 73.95,
-        "momentum": "BULLISH",
-        "macd_hist": 12.6693,
+        "adx_value": 25.47,
+        "momentum": "BEARISH",
+        "macd_hist": -21.6987,
         "bb_overbought": false,
         "bb_oversold": false,
-        "channel_slope": 0.00501,
-        "channel_r2": 0.74,
+        "channel_slope": 0.001688,
+        "channel_r2": 0.115,
         "candlestick": [
-          "BULLISH_ENGULFING"
+          "BEARISH_ENGULFING"
         ],
         "rsi_divergence": null,
         "volume_spike": false,
-        "pivot_high": 8360.0,
-        "pivot_low": 7150.0
+        "pivot_high": 5848.0,
+        "pivot_low": 5233.5
       },
       "learning_state": "NEW"
     },
@@ -1762,6 +1672,86 @@
       "learning_state": "NEW"
     },
     {
+      "symbol": "EICHERMOT.NS",
+      "date": "2026-12-03",
+      "close": 8172.0,
+      "rsi": 64.26,
+      "rsi_threshold": 35,
+      "ma_200": 7416.07,
+      "atr": 201.02,
+      "volume": 421147,
+      "volume_ma": 729204.0,
+      "vol_confirmed": false,
+      "pullback_pct": 1.97,
+      "score": 1,
+      "signal": "HOLD",
+      "trend": "UP",
+      "market_up": true,
+      "market_regime": "STRONG_TREND_UP",
+      "stock_regime": "STRONG_TREND_UP",
+      "stock_slope": 0.00157,
+      "stock_atr_ratio": 1.22,
+      "regime": "STRONG_TREND_UP",
+      "regime_emoji": "\ud83d\ude80",
+      "size_multiplier": 1.0,
+      "min_score_req": 2,
+      "risk_report": {
+        "approved": false,
+        "reason": "Signal is HOLD, not BUY."
+      },
+      "rank_key": 30.749999999999996,
+      "confidence_score": 72,
+      "calibrated_prob": 43.1,
+      "expectancy_r": 0.235,
+      "expectancy_lower_r": 0.0652,
+      "edge_evidence": "none",
+      "edge_n": 0.0,
+      "pros": [
+        "\u2713 Institutional Liquidity: High dollar volume (\u20b9595.9 Cr/day) ensures low slippage",
+        "\u2713 Signal quality weighted because trend direction and volume confirmation carry highest weights (60% combined) under strong index trend conditions.",
+        "\u2713 Core Alignment: Stock and Index share the same 'STRONG_TREND_UP' regime",
+        "\u2713 Long-term Health: Trading above its structural 200-day SMA",
+        "\u2713 Powerful Momentum: ADX trend strength is robust (73.8)",
+        "\u2713 Stable Volatility: ATR ratio is in the optimal band (1.22)",
+        "\u2713 Historical win rate for this setup: 43.1% (2R target \u2192 break-even \u2248 33% before costs)"
+      ],
+      "cons": [
+        "\u2717 Thin Volume: Volume is only 0.58x average (unsupported rally)",
+        "\u2717 No historical evidence yet for this setup (learning journal empty)",
+        "\u2717 Shallow Dip: Pullback is only 2.0% (minor entry discount)"
+      ],
+      "pattern_key": "STRONG_TREND_UP|RSI<70|S1|RISING|NOCNDLE|NOSUPP|NOSPK",
+      "pattern_snapshot": {
+        "support_levels": [
+          6767.5,
+          6870.55,
+          6940.82
+        ],
+        "resistance_levels": [
+          7358.44,
+          7363.89,
+          7394.07
+        ],
+        "near_support": null,
+        "near_resistance": null,
+        "trend_channel": "RISING",
+        "trend_strength": "STRONG",
+        "adx_value": 73.77,
+        "momentum": "BULLISH",
+        "macd_hist": 9.5125,
+        "bb_overbought": false,
+        "bb_oversold": false,
+        "channel_slope": 0.004756,
+        "channel_r2": 0.719,
+        "candlestick": [],
+        "rsi_divergence": null,
+        "volume_spike": false,
+        "pivot_high": 8360.0,
+        "pivot_low": 7332.0
+      },
+      "learning_state": "NEW"
+    },
+    {
       "symbol": "HDFCBANK.NS",
       "date": "2026-12-03",
       "close": 862.0,
@@ -2174,24 +2164,24 @@
     },
     {
       "symbol": "SBILIFE.NS",
-      "date": "2026-12-02",
-      "close": 1842.4,
-      "rsi": 59.2,
+      "date": "2026-12-03",
+      "close": 1841.2,
+      "rsi": 58.96,
       "rsi_threshold": 35,
-      "ma_200": 1823.05,
-      "atr": 41.81,
-      "volume": 1052561,
-      "volume_ma": 1145287.0,
+      "ma_200": 1822.15,
+      "atr": 41.31,
+      "volume": 622613,
+      "volume_ma": 1102806.0,
       "vol_confirmed": false,
-      "pullback_pct": 2.36,
+      "pullback_pct": 2.43,
       "score": 1,
       "signal": "HOLD",
       "trend": "UP",
       "market_up": true,
       "market_regime": "STRONG_TREND_UP",
       "stock_regime": "STRONG_TREND_UP",
-      "stock_slope": 0.00186,
-      "stock_atr_ratio": 1.0,
+      "stock_slope": 0.00179,
+      "stock_atr_ratio": 0.99,
       "regime": "STRONG_TREND_UP",
       "regime_emoji": "\ud83d\ude80",
       "size_multiplier": 1.0,
@@ -2208,16 +2198,17 @@
       "edge_evidence": "none",
       "edge_n": 0.0,
       "pros": [
-        "\u2713 Institutional Liquidity: High dollar volume (\u20b9211.0 Cr/day) ensures low slippage",
+        "\u2713 Institutional Liquidity: High dollar volume (\u20b9203.0 Cr/day) ensures low slippage",
         "\u2713 Signal quality weighted because trend direction and volume confirmation carry highest weights (60% combined) under strong index trend conditions.",
         "\u2713 Core Alignment: Stock and Index share the same 'STRONG_TREND_UP' regime",
         "\u2713 Long-term Health: Trading above its structural 200-day SMA",
-        "\u2713 Powerful Momentum: ADX trend strength is robust (75.5)",
-        "\u2713 Stable Volatility: ATR ratio is in the optimal band (1.00)",
+        "\u2713 Powerful Momentum: ADX trend strength is robust (70.8)",
+        "\u2713 Stable Volatility: ATR ratio is in the optimal band (0.99)",
+        "\u2713 Candlestick Trigger: Bullish 'BEARISH_ENGULFING' candle detected",
         "\u2713 Historical win rate for this setup: 43.1% (2R target \u2192 break-even \u2248 33% before costs)"
       ],
       "cons": [
-        "\u2717 Thin Volume: Volume is only 0.92x average (unsupported rally)",
+        "\u2717 Thin Volume: Volume is only 0.56x average (unsupported rally)",
         "\u2717 No historical evidence yet for this setup (learning journal empty)",
         "\u2717 Shallow Dip: Pullback is only 2.4% (minor entry discount)"
       ],
@@ -2237,18 +2228,20 @@
         "near_resistance": null,
         "trend_channel": "RISING",
         "trend_strength": "STRONG",
-        "adx_value": 75.55,
+        "adx_value": 70.85,
         "momentum": "BULLISH",
-        "macd_hist": 5.1746,
+        "macd_hist": 2.3276,
         "bb_overbought": false,
         "bb_oversold": false,
-        "channel_slope": 0.004387,
-        "channel_r2": 0.799,
-        "candlestick": [],
+        "channel_slope": 0.003674,
+        "channel_r2": 0.751,
+        "candlestick": [
+          "BEARISH_ENGULFING"
+        ],
         "rsi_divergence": null,
         "volume_spike": false,
         "pivot_high": 1915.5,
-        "pivot_low": 1652.2
+        "pivot_low": 1670.0
       },
       "learning_state": "NEW"
     },
@@ -4063,6 +4056,6 @@
     }
   ],
   "warnings": [
-    "\u26a0\ufe0f Strong US Dollar: DXY is 105.1 (heavy pressure on emerging markets, avoid aggressive longs)"
+    "\u26a0\ufe0f Strong US Dollar: DXY is 104.9 (heavy pressure on emerging markets, avoid aggressive longs)"
   ]
 }

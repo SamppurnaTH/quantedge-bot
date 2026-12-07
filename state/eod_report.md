@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-03 13:02_
+_Generated: 2026-12-07 12:56_
 
 ---
 
@@ -7,31 +7,31 @@ _Generated: 2026-12-03 13:02_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.08% | +0.43% | RANGE-BOUND |
-| **Bank Nifty** | -0.80% | — | — |
+| **Nifty 50** | +0.87% | +0.11% | STRONG CLOSE |
+| **Bank Nifty** | +0.23% | — | — |
 
-- **Structural Summary:** *Price trading in a narrow range.*
-- **Advances:** 21 symbols  |  **Declines:** 27 symbols  |  **A/D Ratio:** 0.78
+- **Structural Summary:** *Institutional buying likely continued aggressively into the market close.*
+- **Advances:** 43 symbols  |  **Declines:** 5 symbols  |  **A/D Ratio:** 8.60
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted BEARISH, Market closed NEUTRAL (Nifty -0.08%)
-- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-UP (+0.43%)
+- ✗ Directional Bias: Predicted BEARISH, Market closed BULLISH (Nifty +0.87%)
+- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-UP (+0.11%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
 - Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
-- Today's Actual Nifty Change: -0.08%
+- Today's Actual Nifty Change: +0.87%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
-- **Breadth:** Advances/Declines stood at 21/27 with an A/D Ratio of 0.78.
-- **Smart Money:** Unusual volume detected in CIPLA.NS.
-- **Weakness:** Breakout failures occurred in RELIANCE.NS.
+- **Price Action:** Market closed with a STRONG CLOSE. Institutional buying likely continued aggressively into the market close.
+- **Breadth:** Advances/Declines stood at 43/5 with an A/D Ratio of 8.60.
+- **Smart Money:** Unusual volume detected in DRREDDY.NS, TECHM.NS.
+- **Weakness:** Breakout failures occurred in HEROMOTOCO.NS.
 
 ---
 
@@ -39,11 +39,8 @@ _Generated: 2026-12-03 13:02_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DIVISLAB.NS** | SELL | ₹12134.00 | ₹12681.00 | +4.51% | +0.00R |
-| **HINDUNILVR.NS** | SELL | ₹2176.00 | ₹2167.40 | -0.40% | +0.00R |
-| **KOTAKBANK.NS** | SELL | ₹519.70 | ₹517.35 | -0.45% | +0.00R |
-| **HDFCBANK.NS** | SELL | ₹868.05 | ₹862.00 | -0.70% | +0.00R |
-| **ITC.NS** | SELL | ₹308.25 | ₹299.00 | -3.00% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹12681.00 | ₹12875.00 | +1.53% | +0.00R |
+| **APOLLOHOSP.NS** | SELL | ₹9384.00 | ₹9348.00 | -0.38% | +0.00R |
 
 ---
 
@@ -61,12 +58,12 @@ _Generated: 2026-12-03 13:02_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Range-Bound Consolidation Likelihood Elevated**
+> **Bullish Continuation Likelihood Elevated**
 
-*Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.*
+*Technical metrics indicate positive upward momentum has a high probability of follow-through, though opening prints remain subject to global indices.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **41.4%** |
-| 🟡 Sideways / Range-Bound | **25.7%** |
-| 🔴 Bearish Continuation | **32.9%** |
+| 🟢 Bullish Continuation | **56.6%** |
+| 🟡 Sideways / Range-Bound | **24.2%** |
+| 🔴 Bearish Continuation | **19.2%** |

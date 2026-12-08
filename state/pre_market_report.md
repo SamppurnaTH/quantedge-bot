@@ -1,5 +1,5 @@
 # 🌅 QuantEdge Intelligence Cockpit — Pre-Market Briefing
-_Generated: 2026-12-08 00:15_
+_Generated: 2026-12-08 22:11_
 
 ---
 
@@ -8,14 +8,14 @@ _Generated: 2026-12-08 00:15_
 | :--- | :--- |
 | **Index Regime** | 🚀 STRONG_TREND_UP  (Strong uptrend — score ≥ 2, full size) |
 | **Risk Level** | HIGH |
-| **Opening Bias** | BEARISH (100% confidence) |
+| **Opening Bias** | BEARISH (70% confidence) |
 | **Gap Outlook** | High Gap Down Probability |
 | **Interpretation** | *Risk-off global cues — protect open positions, avoid chasing early momentum.* |
 
 ---
 
 ## 🚫 Section 2 — Capital Protection Alerts
-_No critical risk warnings detected for this session._
+- ⚠️ ⚠️ Strong US Dollar: DXY is 104.7 (heavy pressure on emerging markets, avoid aggressive longs)
 
 ---
 
@@ -33,10 +33,12 @@ _No critical risk warnings detected for this session._
 ## 📊 Section 5 — Market Internals (Global Snapshot)
 | Asset | Value | Change | Impact |
 | :--- | :--- | :--- | :--- |
-| US (S&P 500) | 7222.54 | -1.02% | BEARISH — bearish pressure |
-| US (Nasdaq) | 23826.04 | -1.49% | BEARISH — bearish pressure |
-| VIX (Volatility) | 23.26 | +7.34% | BEARISH — volatility expansion |
-| Bond Yields (10Y) | 5.0 | -0.36% | NEUTRAL — No major impact |
+| US (S&P 500) | 7257.08 | +0.48% | NEUTRAL — No major impact |
+| US (Nasdaq) | 24026.11 | +0.84% | BULLISH — bullish support |
+| VIX (Volatility) | 21.83 | -6.15% | BEARISH — volatility expansion |
+| Crude Oil | 82.28 | +0.85% | NEUTRAL — No major impact |
+| Dollar Index | 104.74 | +0.09% | BEARISH — pressure on emerging markets |
+| Bond Yields (10Y) | 5.0 | +0.0% | NEUTRAL — No major impact |
 
 ---
 
@@ -52,14 +54,14 @@ _No critical risk warnings detected for this session._
 ## ⚡ Sector Strength Rankings
 | Sector | 5D Avg Return | Status |
 | :--- | :--- | :--- |
-| Pharma | +2.71% | STRONG |
-| Banking | +1.95% | STRONG |
-| IT | +0.85% | STRONG |
-| Telecom | -0.91% | WEAK |
-| FMCG | -0.97% | WEAK |
-| Energy/Infra | -1.15% | WEAK |
-| Metals | -1.42% | WEAK |
-| Agro | -1.49% | WEAK |
-| Consumer | -2.3% | WEAK |
-| Auto | -2.37% | WEAK |
-| NBFC | -2.38% | WEAK |
+| IT | +3.23% | STRONG |
+| Pharma | +2.65% | STRONG |
+| FMCG | +0.41% | NEUTRAL |
+| Banking | -0.13% | NEUTRAL |
+| Metals | -0.34% | NEUTRAL |
+| Energy/Infra | -1.5% | WEAK |
+| Agro | -2.28% | WEAK |
+| NBFC | -2.63% | WEAK |
+| Consumer | -2.9% | WEAK |
+| Auto | -2.92% | WEAK |
+| Telecom | -4.25% | WEAK |

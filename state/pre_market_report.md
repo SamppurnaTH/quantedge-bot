@@ -1,5 +1,5 @@
 # 🌅 QuantEdge Intelligence Cockpit — Pre-Market Briefing
-_Generated: 2026-12-04 19:32_
+_Generated: 2026-12-08 00:15_
 
 ---
 
@@ -15,7 +15,7 @@ _Generated: 2026-12-04 19:32_
 ---
 
 ## 🚫 Section 2 — Capital Protection Alerts
-- ⚠️ ⚠️ Strong US Dollar: DXY is 104.9 (heavy pressure on emerging markets, avoid aggressive longs)
+_No critical risk warnings detected for this session._
 
 ---
 
@@ -33,12 +33,10 @@ _Generated: 2026-12-04 19:32_
 ## 📊 Section 5 — Market Internals (Global Snapshot)
 | Asset | Value | Change | Impact |
 | :--- | :--- | :--- | :--- |
-| US (S&P 500) | 7309.7 | -1.3% | BEARISH — bearish pressure |
-| US (Nasdaq) | 24243.71 | -2.14% | BEARISH — bearish pressure |
-| VIX (Volatility) | 20.41 | +10.56% | BEARISH — volatility expansion |
-| Crude Oil | 83.18 | -1.4% | NEUTRAL — No major impact |
-| Dollar Index | 104.91 | -0.12% | BEARISH — pressure on emerging markets |
-| Bond Yields (10Y) | 5.02 | -1.1% | NEUTRAL — No major impact |
+| US (S&P 500) | 7222.54 | -1.02% | BEARISH — bearish pressure |
+| US (Nasdaq) | 23826.04 | -1.49% | BEARISH — bearish pressure |
+| VIX (Volatility) | 23.26 | +7.34% | BEARISH — volatility expansion |
+| Bond Yields (10Y) | 5.0 | -0.36% | NEUTRAL — No major impact |
 
 ---
 
@@ -54,14 +52,14 @@ _Generated: 2026-12-04 19:32_
 ## ⚡ Sector Strength Rankings
 | Sector | 5D Avg Return | Status |
 | :--- | :--- | :--- |
-| Pharma | +2.38% | STRONG |
-| Agro | +0.35% | NEUTRAL |
-| Metals | -0.17% | NEUTRAL |
-| Banking | -0.43% | NEUTRAL |
-| Energy/Infra | -1.08% | WEAK |
-| Consumer | -1.79% | WEAK |
-| NBFC | -1.91% | WEAK |
-| Telecom | -2.31% | WEAK |
-| FMCG | -2.64% | WEAK |
-| Auto | -3.92% | WEAK |
-| IT | -4.1% | WEAK |
+| Pharma | +2.71% | STRONG |
+| Banking | +1.95% | STRONG |
+| IT | +0.85% | STRONG |
+| Telecom | -0.91% | WEAK |
+| FMCG | -0.97% | WEAK |
+| Energy/Infra | -1.15% | WEAK |
+| Metals | -1.42% | WEAK |
+| Agro | -1.49% | WEAK |
+| Consumer | -2.3% | WEAK |
+| Auto | -2.37% | WEAK |
+| NBFC | -2.38% | WEAK |

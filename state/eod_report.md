@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-08 14:05_
+_Generated: 2026-12-09 16:13_
 
 ---
 
@@ -7,30 +7,30 @@ _Generated: 2026-12-08 14:05_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | +0.05% | -0.14% | FAILED RALLY |
-| **Bank Nifty** | -0.17% | — | — |
+| **Nifty 50** | +0.11% | +0.01% | ACCUMULATION |
+| **Bank Nifty** | +0.22% | — | — |
 
-- **Structural Summary:** *Late-day selloff completely erased early gains, signaling distribution.*
-- **Advances:** 29 symbols  |  **Declines:** 19 symbols  |  **A/D Ratio:** 1.53
+- **Structural Summary:** *Strong intra-day rebound; buyers absorbed panic selling at lows.*
+- **Advances:** 17 symbols  |  **Declines:** 31 symbols  |  **A/D Ratio:** 0.55
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted BEARISH, Market closed NEUTRAL (Nifty +0.05%)
-- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-DOWN (-0.14%)
+- ✗ Directional Bias: Predicted BEARISH, Market closed NEUTRAL (Nifty +0.11%)
+- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was FLAT OPEN (+0.01%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Bullish Continuation Likelihood Elevated*
-- Today's Actual Nifty Change: +0.05%
+- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
+- Today's Actual Nifty Change: +0.11%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a FAILED RALLY. Late-day selloff completely erased early gains, signaling distribution.
-- **Breadth:** Advances/Declines stood at 29/19 with an A/D Ratio of 1.53.
-- **Smart Money:** Unusual volume detected in INFY.NS, TECHM.NS.
+- **Price Action:** Market closed with a ACCUMULATION. Strong intra-day rebound; buyers absorbed panic selling at lows.
+- **Breadth:** Advances/Declines stood at 17/31 with an A/D Ratio of 0.55.
+- **Smart Money:** Unusual volume detected in HCLTECH.NS, UPL.NS.
 - **Weakness:** Breakout failures occurred in none.
 
 ---
@@ -39,9 +39,8 @@ _Generated: 2026-12-08 14:05_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HINDUNILVR.NS** | SELL | ₹2207.00 | ₹2253.30 | +2.10% | +0.00R |
-| **DIVISLAB.NS** | SELL | ₹12841.00 | ₹12705.00 | -1.06% | +0.00R |
-| **KOTAKBANK.NS** | SELL | ₹529.95 | ₹518.80 | -2.10% | +0.00R |
+| **HINDUNILVR.NS** | SELL | ₹2227.90 | ₹2233.60 | +0.26% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹12875.00 | ₹12628.00 | -1.92% | +0.00R |
 
 ---
 
@@ -65,6 +64,6 @@ _Generated: 2026-12-08 14:05_
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **35.7%** |
+| 🟢 Bullish Continuation | **38.2%** |
 | 🟡 Sideways / Range-Bound | **26.7%** |
-| 🔴 Bearish Continuation | **37.6%** |
+| 🔴 Bearish Continuation | **35.1%** |

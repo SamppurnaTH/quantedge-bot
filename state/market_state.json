@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "market_regime": "STRONG_TREND_UP",
-  "risk_level": "HIGH",
-  "breadth_score": 60,
-  "volatility_state": "HIGH_VOLATILITY",
+  "risk_level": "MEDIUM",
+  "breadth_score": 35,
+  "volatility_state": "NORMAL",
   "sector_leaders": [
     "IT",
     "Pharma"
   ],
   "sector_laggards": [
-    "NBFC",
-    "Telecom"
+    "Telecom",
+    "Agro"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.38,
+    "bearish": 0.35,
     "sideways": 0.27,
-    "bullish": 0.36
+    "bullish": 0.38
   }
 }

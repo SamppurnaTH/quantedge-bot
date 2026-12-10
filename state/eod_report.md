@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-09 16:13_
+_Generated: 2026-12-10 17:54_
 
 ---
 
@@ -7,30 +7,30 @@ _Generated: 2026-12-09 16:13_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | +0.11% | +0.01% | ACCUMULATION |
-| **Bank Nifty** | +0.22% | — | — |
+| **Nifty 50** | -0.94% | -0.28% | WEAK CLOSE |
+| **Bank Nifty** | -0.66% | — | — |
 
-- **Structural Summary:** *Strong intra-day rebound; buyers absorbed panic selling at lows.*
-- **Advances:** 17 symbols  |  **Declines:** 31 symbols  |  **A/D Ratio:** 0.55
+- **Structural Summary:** *Heavy institutional distribution occurred, pulling the index to daily lows.*
+- **Advances:** 11 symbols  |  **Declines:** 37 symbols  |  **A/D Ratio:** 0.30
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted BEARISH, Market closed NEUTRAL (Nifty +0.11%)
-- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was FLAT OPEN (+0.01%)
+- ✓ Directional Bias: Predicted BEARISH, Market closed BEARISH (Nifty -0.94%)
+- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-DOWN (-0.28%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
 - Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
-- Today's Actual Nifty Change: +0.11%
+- Today's Actual Nifty Change: -0.94%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a ACCUMULATION. Strong intra-day rebound; buyers absorbed panic selling at lows.
-- **Breadth:** Advances/Declines stood at 17/31 with an A/D Ratio of 0.55.
-- **Smart Money:** Unusual volume detected in HCLTECH.NS, UPL.NS.
+- **Price Action:** Market closed with a WEAK CLOSE. Heavy institutional distribution occurred, pulling the index to daily lows.
+- **Breadth:** Advances/Declines stood at 11/37 with an A/D Ratio of 0.30.
+- **Smart Money:** Unusual volume detected in ADANIPORTS.NS.
 - **Weakness:** Breakout failures occurred in none.
 
 ---
@@ -39,8 +39,9 @@ _Generated: 2026-12-09 16:13_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HINDUNILVR.NS** | SELL | ₹2227.90 | ₹2233.60 | +0.26% | +0.00R |
-| **DIVISLAB.NS** | SELL | ₹12875.00 | ₹12628.00 | -1.92% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹12705.00 | ₹12733.00 | +0.22% | +0.00R |
+| **CIPLA.NS** | SELL | ₹1498.90 | ₹1492.00 | -0.46% | +0.00R |
+| **HINDUNILVR.NS** | SELL | ₹2253.30 | ₹2220.00 | -1.48% | +0.00R |
 
 ---
 
@@ -58,12 +59,12 @@ _Generated: 2026-12-09 16:13_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Range-Bound Consolidation Likelihood Elevated**
+> **Bearish to Neutral Distribution Bias**
 
-*Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.*
+*Mild selling pressure indicates a softer tone, likely consolidating unless new institutional support materializes.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **38.2%** |
-| 🟡 Sideways / Range-Bound | **26.7%** |
-| 🔴 Bearish Continuation | **35.1%** |
+| 🟢 Bullish Continuation | **24.5%** |
+| 🟡 Sideways / Range-Bound | **24.2%** |
+| 🔴 Bearish Continuation | **51.3%** |

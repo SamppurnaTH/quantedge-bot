@@ -1,5 +1,5 @@
 # 🌅 QuantEdge Intelligence Cockpit — Pre-Market Briefing
-_Generated: 2026-12-11 04:01_
+_Generated: 2026-12-11 19:13_
 
 ---
 
@@ -8,15 +8,14 @@ _Generated: 2026-12-11 04:01_
 | :--- | :--- |
 | **Index Regime** | 🚀 STRONG_TREND_UP  (Strong uptrend — score ≥ 2, full size) |
 | **Risk Level** | HIGH |
-| **Opening Bias** | BEARISH (90% confidence) |
-| **Gap Outlook** | High Gap Down Probability |
-| **Interpretation** | *Risk-off global cues — protect open positions, avoid chasing early momentum.* |
+| **Opening Bias** | WEAK BULLISH (52% confidence) |
+| **Gap Outlook** | Mild Gap Up / Flat |
+| **Interpretation** | *Positive global cues support an upside open — watch for early continuation setups.* |
 
 ---
 
 ## 🚫 Section 2 — Capital Protection Alerts
-- ⚠️ ⚠️ Extreme Volatility: VIX is 26.2 (reduce capital exposure & position sizes immediately)
-- ⚠️ ⚠️ Strong US Dollar: DXY is 105.6 (heavy pressure on emerging markets, avoid aggressive longs)
+- ⚠️ ⚠️ Strong US Dollar: DXY is 105.5 (heavy pressure on emerging markets, avoid aggressive longs)
 
 ---
 
@@ -34,13 +33,12 @@ _Generated: 2026-12-11 04:01_
 ## 📊 Section 5 — Market Internals (Global Snapshot)
 | Asset | Value | Change | Impact |
 | :--- | :--- | :--- | :--- |
-| US (S&P 500) | 7046.57 | -2.91% | BEARISH — bearish pressure |
-| US (Nasdaq) | 23334.34 | -3.03% | BEARISH — bearish pressure |
-| VIX (Volatility) | 26.23 | +26.53% | BEARISH — volatility expansion |
-| Crude Oil | 80.1 | -2.33% | BULLISH — softening crude oil / supportive |
-| Dollar Index | 105.64 | +0.95% | BEARISH — pressure on emerging markets |
-| Bond Yields (10Y) | 4.93 | -0.16% | NEUTRAL — No major impact |
-| Japan (Nikkei 225) | 57975.77 | -3.07% | BEARISH — bearish pressure |
+| US (S&P 500) | 7092.52 | +0.65% | BULLISH — bullish support |
+| US (Nasdaq) | 23616.45 | +1.21% | BULLISH — bullish support |
+| VIX (Volatility) | 22.82 | -13.0% | BEARISH — volatility expansion |
+| Crude Oil | 77.53 | -5.35% | BULLISH — softening crude oil / supportive |
+| Dollar Index | 105.51 | -0.16% | BEARISH — pressure on emerging markets |
+| Bond Yields (10Y) | 4.9 | -0.65% | NEUTRAL — No major impact |
 
 ---
 
@@ -56,14 +54,14 @@ _Generated: 2026-12-11 04:01_
 ## ⚡ Sector Strength Rankings
 | Sector | 5D Avg Return | Status |
 | :--- | :--- | :--- |
-| IT | +7.49% | STRONG |
-| Pharma | +1.74% | STRONG |
-| Consumer | +1.53% | STRONG |
-| FMCG | +1.22% | STRONG |
-| Banking | +0.96% | STRONG |
-| Auto | +0.59% | STRONG |
-| Metals | +0.4% | NEUTRAL |
-| NBFC | -0.68% | WEAK |
-| Energy/Infra | -1.48% | WEAK |
+| IT | +7.42% | STRONG |
+| Consumer | +2.04% | STRONG |
+| Banking | +0.98% | STRONG |
+| FMCG | +0.87% | STRONG |
+| Auto | +0.68% | STRONG |
+| Pharma | +0.59% | STRONG |
+| Metals | +0.02% | NEUTRAL |
+| NBFC | -0.59% | WEAK |
+| Energy/Infra | -1.64% | WEAK |
 | Telecom | -2.62% | WEAK |
 | Agro | -3.08% | WEAK |

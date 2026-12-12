@@ -1,59 +1,67 @@
 {
   "cycle": "PRE-MARKET",
-  "timestamp": "2026-12-11 19:13",
+  "timestamp": "2026-12-12 03:54",
   "global_snapshot": [
     {
       "name": "US (S&P 500)",
       "ticker": "^GSPC",
-      "value": 7092.52,
-      "change": 0.65,
-      "impact": "BULLISH",
-      "impact_text": "bullish support"
+      "value": 7066.17,
+      "change": 0.28,
+      "impact": "NEUTRAL",
+      "impact_text": "No major impact"
     },
     {
       "name": "US (Nasdaq)",
       "ticker": "^IXIC",
-      "value": 23616.45,
-      "change": 1.21,
+      "value": 23587.96,
+      "change": 1.09,
       "impact": "BULLISH",
       "impact_text": "bullish support"
     },
     {
       "name": "VIX (Volatility)",
       "ticker": "^VIX",
-      "value": 22.82,
-      "change": -13.0,
+      "value": 23.25,
+      "change": -11.36,
       "impact": "BEARISH",
       "impact_text": "volatility expansion"
     },
     {
       "name": "Crude Oil",
       "ticker": "CL=F",
-      "value": 77.53,
-      "change": -5.35,
+      "value": 76.95,
+      "change": -6.06,
       "impact": "BULLISH",
       "impact_text": "softening crude oil / supportive"
     },
     {
       "name": "Dollar Index",
       "ticker": "DX-Y.NYB",
-      "value": 105.51,
-      "change": -0.16,
+      "value": 105.49,
+      "change": -0.17,
       "impact": "BEARISH",
       "impact_text": "pressure on emerging markets"
     },
     {
       "name": "Bond Yields (10Y)",
       "ticker": "^TNX",
-      "value": 4.9,
-      "change": -0.65,
+      "value": 4.88,
+      "change": -0.93,
       "impact": "NEUTRAL",
       "impact_text": "No major impact"
+    },
+    {
+      "name": "Japan (Nikkei 225)",
+      "ticker": "^N225",
+      "value": 57564.61,
+      "change": -3.76,
+      "impact": "BEARISH",
+      "impact_text": "bearish pressure"
     }
   ],
-  "opening_bias": "WEAK BULLISH",
-  "confidence_pct": 52,
-  "gap_probability": "Mild Gap Up / Flat",
+  "opening_bias": "BEARISH",
+  "confidence_pct": 68,
+  "gap_probability": "High Gap Down Probability",
   "risk_level": "HIGH",
   "market_regime": "STRONG_TREND_UP",
   "sector_rankings": [

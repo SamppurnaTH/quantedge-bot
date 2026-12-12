@@ -1,5 +1,5 @@
 # 🌅 QuantEdge Intelligence Cockpit — Pre-Market Briefing
-_Generated: 2026-12-11 19:13_
+_Generated: 2026-12-12 03:54_
 
 ---
 
@@ -8,9 +8,9 @@ _Generated: 2026-12-11 19:13_
 | :--- | :--- |
 | **Index Regime** | 🚀 STRONG_TREND_UP  (Strong uptrend — score ≥ 2, full size) |
 | **Risk Level** | HIGH |
-| **Opening Bias** | WEAK BULLISH (52% confidence) |
-| **Gap Outlook** | Mild Gap Up / Flat |
-| **Interpretation** | *Positive global cues support an upside open — watch for early continuation setups.* |
+| **Opening Bias** | BEARISH (68% confidence) |
+| **Gap Outlook** | High Gap Down Probability |
+| **Interpretation** | *Risk-off global cues — protect open positions, avoid chasing early momentum.* |
 
 ---
 
@@ -33,12 +33,13 @@ _Generated: 2026-12-11 19:13_
 ## 📊 Section 5 — Market Internals (Global Snapshot)
 | Asset | Value | Change | Impact |
 | :--- | :--- | :--- | :--- |
-| US (S&P 500) | 7092.52 | +0.65% | BULLISH — bullish support |
-| US (Nasdaq) | 23616.45 | +1.21% | BULLISH — bullish support |
-| VIX (Volatility) | 22.82 | -13.0% | BEARISH — volatility expansion |
-| Crude Oil | 77.53 | -5.35% | BULLISH — softening crude oil / supportive |
-| Dollar Index | 105.51 | -0.16% | BEARISH — pressure on emerging markets |
-| Bond Yields (10Y) | 4.9 | -0.65% | NEUTRAL — No major impact |
+| US (S&P 500) | 7066.17 | +0.28% | NEUTRAL — No major impact |
+| US (Nasdaq) | 23587.96 | +1.09% | BULLISH — bullish support |
+| VIX (Volatility) | 23.25 | -11.36% | BEARISH — volatility expansion |
+| Crude Oil | 76.95 | -6.06% | BULLISH — softening crude oil / supportive |
+| Dollar Index | 105.49 | -0.17% | BEARISH — pressure on emerging markets |
+| Bond Yields (10Y) | 4.88 | -0.93% | NEUTRAL — No major impact |
+| Japan (Nikkei 225) | 57564.61 | -3.76% | BEARISH — bearish pressure |
 
 ---
 

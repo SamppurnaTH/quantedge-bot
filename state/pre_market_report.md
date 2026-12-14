@@ -1,5 +1,5 @@
 # 🌅 QuantEdge Intelligence Cockpit — Pre-Market Briefing
-_Generated: 2026-12-12 03:54_
+_Generated: 2026-12-14 18:51_
 
 ---
 
@@ -8,14 +8,14 @@ _Generated: 2026-12-12 03:54_
 | :--- | :--- |
 | **Index Regime** | 🚀 STRONG_TREND_UP  (Strong uptrend — score ≥ 2, full size) |
 | **Risk Level** | HIGH |
-| **Opening Bias** | BEARISH (68% confidence) |
+| **Opening Bias** | BEARISH (100% confidence) |
 | **Gap Outlook** | High Gap Down Probability |
 | **Interpretation** | *Risk-off global cues — protect open positions, avoid chasing early momentum.* |
 
 ---
 
 ## 🚫 Section 2 — Capital Protection Alerts
-- ⚠️ ⚠️ Strong US Dollar: DXY is 105.5 (heavy pressure on emerging markets, avoid aggressive longs)
+_No critical risk warnings detected for this session._
 
 ---
 
@@ -33,13 +33,10 @@ _Generated: 2026-12-12 03:54_
 ## 📊 Section 5 — Market Internals (Global Snapshot)
 | Asset | Value | Change | Impact |
 | :--- | :--- | :--- | :--- |
-| US (S&P 500) | 7066.17 | +0.28% | NEUTRAL — No major impact |
-| US (Nasdaq) | 23587.96 | +1.09% | BULLISH — bullish support |
-| VIX (Volatility) | 23.25 | -11.36% | BEARISH — volatility expansion |
-| Crude Oil | 76.95 | -6.06% | BULLISH — softening crude oil / supportive |
-| Dollar Index | 105.49 | -0.17% | BEARISH — pressure on emerging markets |
-| Bond Yields (10Y) | 4.88 | -0.93% | NEUTRAL — No major impact |
-| Japan (Nikkei 225) | 57564.61 | -3.76% | BEARISH — bearish pressure |
+| US (S&P 500) | 7044.27 | -0.31% | NEUTRAL — No major impact |
+| US (Nasdaq) | 23554.28 | -0.14% | NEUTRAL — No major impact |
+| VIX (Volatility) | 23.64 | +1.68% | BEARISH — volatility expansion |
+| Bond Yields (10Y) | 4.85 | -0.66% | NEUTRAL — No major impact |
 
 ---
 
@@ -55,14 +52,14 @@ _Generated: 2026-12-12 03:54_
 ## ⚡ Sector Strength Rankings
 | Sector | 5D Avg Return | Status |
 | :--- | :--- | :--- |
-| IT | +7.42% | STRONG |
-| Consumer | +2.04% | STRONG |
-| Banking | +0.98% | STRONG |
-| FMCG | +0.87% | STRONG |
-| Auto | +0.68% | STRONG |
-| Pharma | +0.59% | STRONG |
-| Metals | +0.02% | NEUTRAL |
-| NBFC | -0.59% | WEAK |
-| Energy/Infra | -1.64% | WEAK |
-| Telecom | -2.62% | WEAK |
-| Agro | -3.08% | WEAK |
+| IT | +3.84% | STRONG |
+| Consumer | +3.46% | STRONG |
+| Auto | +2.57% | STRONG |
+| NBFC | +2.25% | STRONG |
+| Banking | +1.42% | STRONG |
+| FMCG | +0.8% | STRONG |
+| Pharma | +0.69% | STRONG |
+| Metals | -0.11% | NEUTRAL |
+| Energy/Infra | -0.74% | WEAK |
+| Telecom | -1.22% | WEAK |
+| Agro | -2.27% | WEAK |

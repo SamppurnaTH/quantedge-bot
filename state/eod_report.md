@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-10 17:54_
+_Generated: 2026-12-15 08:10_
 
 ---
 
@@ -7,30 +7,30 @@ _Generated: 2026-12-10 17:54_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.94% | -0.28% | WEAK CLOSE |
-| **Bank Nifty** | -0.66% | — | — |
+| **Nifty 50** | +0.04% | +0.26% | RANGE-BOUND |
+| **Bank Nifty** | -0.25% | — | — |
 
-- **Structural Summary:** *Heavy institutional distribution occurred, pulling the index to daily lows.*
-- **Advances:** 11 symbols  |  **Declines:** 37 symbols  |  **A/D Ratio:** 0.30
+- **Structural Summary:** *Price trading in a narrow range.*
+- **Advances:** 23 symbols  |  **Declines:** 25 symbols  |  **A/D Ratio:** 0.92
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✓ Directional Bias: Predicted BEARISH, Market closed BEARISH (Nifty -0.94%)
-- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-DOWN (-0.28%)
+- ✗ Directional Bias: Predicted BEARISH, Market closed NEUTRAL (Nifty +0.04%)
+- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-UP (+0.26%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
-- Today's Actual Nifty Change: -0.94%
+- Yesterday's Forecast: *Bearish to Neutral Distribution Bias*
+- Today's Actual Nifty Change: +0.04%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a WEAK CLOSE. Heavy institutional distribution occurred, pulling the index to daily lows.
-- **Breadth:** Advances/Declines stood at 11/37 with an A/D Ratio of 0.30.
-- **Smart Money:** Unusual volume detected in ADANIPORTS.NS.
+- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
+- **Breadth:** Advances/Declines stood at 23/25 with an A/D Ratio of 0.92.
+- **Smart Money:** Unusual volume detected in HEROMOTOCO.NS, SUNPHARMA.NS.
 - **Weakness:** Breakout failures occurred in none.
 
 ---
@@ -39,9 +39,7 @@ _Generated: 2026-12-10 17:54_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DIVISLAB.NS** | SELL | ₹12705.00 | ₹12733.00 | +0.22% | +0.00R |
-| **CIPLA.NS** | SELL | ₹1498.90 | ₹1492.00 | -0.46% | +0.00R |
-| **HINDUNILVR.NS** | SELL | ₹2253.30 | ₹2220.00 | -1.48% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹12721.00 | ₹12721.00 | +0.00% | +0.00R |
 
 ---
 
@@ -59,12 +57,12 @@ _Generated: 2026-12-10 17:54_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Bearish to Neutral Distribution Bias**
+> **Neutral to Bullish Reversal Bias**
 
-*Mild selling pressure indicates a softer tone, likely consolidating unless new institutional support materializes.*
+*Subtle buyer absorption suggests a mild upward bias, though overall directional commitment is relatively low.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **24.5%** |
-| 🟡 Sideways / Range-Bound | **24.2%** |
-| 🔴 Bearish Continuation | **51.3%** |
+| 🟢 Bullish Continuation | **42.2%** |
+| 🟡 Sideways / Range-Bound | **25.7%** |
+| 🔴 Bearish Continuation | **32.1%** |

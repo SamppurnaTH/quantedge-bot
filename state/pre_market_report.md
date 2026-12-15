@@ -1,5 +1,5 @@
 # 🌅 QuantEdge Intelligence Cockpit — Pre-Market Briefing
-_Generated: 2026-12-14 18:51_
+_Generated: 2026-12-15 22:50_
 
 ---
 
@@ -15,7 +15,8 @@ _Generated: 2026-12-14 18:51_
 ---
 
 ## 🚫 Section 2 — Capital Protection Alerts
-_No critical risk warnings detected for this session._
+- ⚠️ ⚠️ Extreme Volatility: VIX is 25.4 (reduce capital exposure & position sizes immediately)
+- ⚠️ ⚠️ Strong US Dollar: DXY is 105.8 (heavy pressure on emerging markets, avoid aggressive longs)
 
 ---
 
@@ -33,10 +34,12 @@ _No critical risk warnings detected for this session._
 ## 📊 Section 5 — Market Internals (Global Snapshot)
 | Asset | Value | Change | Impact |
 | :--- | :--- | :--- | :--- |
-| US (S&P 500) | 7044.27 | -0.31% | NEUTRAL — No major impact |
-| US (Nasdaq) | 23554.28 | -0.14% | NEUTRAL — No major impact |
-| VIX (Volatility) | 23.64 | +1.68% | BEARISH — volatility expansion |
-| Bond Yields (10Y) | 4.85 | -0.66% | NEUTRAL — No major impact |
+| US (S&P 500) | 6893.46 | -1.3% | BEARISH — bearish pressure |
+| US (Nasdaq) | 23106.43 | -0.87% | BEARISH — bearish pressure |
+| VIX (Volatility) | 25.4 | +3.21% | BEARISH — volatility expansion |
+| Crude Oil | 76.12 | -1.81% | NEUTRAL — No major impact |
+| Dollar Index | 105.8 | -0.11% | BEARISH — pressure on emerging markets |
+| Bond Yields (10Y) | 4.84 | -0.41% | NEUTRAL — No major impact |
 
 ---
 
@@ -52,14 +55,14 @@ _No critical risk warnings detected for this session._
 ## ⚡ Sector Strength Rankings
 | Sector | 5D Avg Return | Status |
 | :--- | :--- | :--- |
-| IT | +3.84% | STRONG |
-| Consumer | +3.46% | STRONG |
-| Auto | +2.57% | STRONG |
-| NBFC | +2.25% | STRONG |
-| Banking | +1.42% | STRONG |
-| FMCG | +0.8% | STRONG |
-| Pharma | +0.69% | STRONG |
-| Metals | -0.11% | NEUTRAL |
-| Energy/Infra | -0.74% | WEAK |
-| Telecom | -1.22% | WEAK |
-| Agro | -2.27% | WEAK |
+| Consumer | +1.98% | STRONG |
+| Auto | +1.92% | STRONG |
+| NBFC | +1.53% | STRONG |
+| Banking | +1.41% | STRONG |
+| Pharma | +0.4% | NEUTRAL |
+| FMCG | -1.06% | WEAK |
+| Metals | -1.28% | WEAK |
+| IT | -1.55% | WEAK |
+| Energy/Infra | -1.68% | WEAK |
+| Telecom | -1.88% | WEAK |
+| Agro | -4.63% | WEAK |

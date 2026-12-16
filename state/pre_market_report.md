@@ -1,5 +1,5 @@
 # 🌅 QuantEdge Intelligence Cockpit — Pre-Market Briefing
-_Generated: 2026-12-16 04:54_
+_Generated: 2026-12-16 20:07_
 
 ---
 
@@ -8,15 +8,14 @@ _Generated: 2026-12-16 04:54_
 | :--- | :--- |
 | **Index Regime** | 🚀 STRONG_TREND_UP  (Strong uptrend — score ≥ 2, full size) |
 | **Risk Level** | HIGH |
-| **Opening Bias** | BEARISH (100% confidence) |
-| **Gap Outlook** | High Gap Down Probability |
+| **Opening Bias** | WEAK BEARISH (60% confidence) |
+| **Gap Outlook** | Mild Gap Down / Flat |
 | **Interpretation** | *Risk-off global cues — protect open positions, avoid chasing early momentum.* |
 
 ---
 
 ## 🚫 Section 2 — Capital Protection Alerts
-- ⚠️ ⚠️ Extreme Volatility: VIX is 25.4 (reduce capital exposure & position sizes immediately)
-- ⚠️ ⚠️ Strong US Dollar: DXY is 106.0 (heavy pressure on emerging markets, avoid aggressive longs)
+- ⚠️ ⚠️ Strong US Dollar: DXY is 106.6 (heavy pressure on emerging markets, avoid aggressive longs)
 
 ---
 
@@ -34,12 +33,12 @@ _Generated: 2026-12-16 04:54_
 ## 📊 Section 5 — Market Internals (Global Snapshot)
 | Asset | Value | Change | Impact |
 | :--- | :--- | :--- | :--- |
-| US (S&P 500) | 6893.46 | -1.3% | BEARISH — bearish pressure |
-| US (Nasdaq) | 23106.43 | -0.87% | BEARISH — bearish pressure |
-| VIX (Volatility) | 25.4 | +3.21% | BEARISH — volatility expansion |
-| Crude Oil | 76.56 | -1.24% | NEUTRAL — No major impact |
-| Dollar Index | 106.01 | +0.09% | BEARISH — pressure on emerging markets |
-| Bond Yields (10Y) | 4.84 | -0.41% | NEUTRAL — No major impact |
+| US (S&P 500) | 6986.17 | +1.34% | BULLISH — bullish support |
+| US (Nasdaq) | 23513.03 | +1.76% | BULLISH — bullish support |
+| VIX (Volatility) | 23.48 | -7.56% | BEARISH — volatility expansion |
+| Crude Oil | 78.59 | +3.3% | BEARISH — crude oil surge / inflation risk |
+| Dollar Index | 106.62 | +0.85% | BEARISH — pressure on emerging markets |
+| Bond Yields (10Y) | 4.89 | +1.16% | NEUTRAL — No major impact |
 
 ---
 
@@ -55,13 +54,13 @@ _Generated: 2026-12-16 04:54_
 ## ⚡ Sector Strength Rankings
 | Sector | 5D Avg Return | Status |
 | :--- | :--- | :--- |
-| NBFC | +1.6% | STRONG |
-| Pharma | +1.53% | STRONG |
-| Auto | +1.42% | STRONG |
-| Banking | +1.31% | STRONG |
-| Consumer | +0.51% | STRONG |
+| NBFC | +2.25% | STRONG |
+| Pharma | +1.55% | STRONG |
+| Auto | +1.47% | STRONG |
+| Banking | +0.81% | STRONG |
+| Consumer | -0.31% | NEUTRAL |
 | Telecom | -0.62% | WEAK |
-| FMCG | -1.25% | WEAK |
+| FMCG | -1.46% | WEAK |
 | Energy/Infra | -1.68% | WEAK |
 | Metals | -2.41% | WEAK |
 | IT | -2.48% | WEAK |

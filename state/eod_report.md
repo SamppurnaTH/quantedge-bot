@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-16 14:06_
+_Generated: 2026-12-17 09:29_
 
 ---
 
@@ -17,11 +17,11 @@ _Generated: 2026-12-16 14:06_
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✓ Directional Bias: Predicted BEARISH, Market closed BEARISH (Nifty -0.90%)
-- ✗ Opening Gap: Predicted High Gap Down Probability, Actual open was GAP-DOWN (-0.42%)
+- ✓ Directional Bias: Predicted WEAK BEARISH, Market closed BEARISH (Nifty -0.90%)
+- ✗ Opening Gap: Predicted Mild Gap Down / Flat, Actual open was GAP-DOWN (-0.42%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Neutral to Bullish Reversal Bias*
+- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
 - Today's Actual Nifty Change: -0.90%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 

@@ -1,20 +1,20 @@
 {
   "date": "2026-12-17",
   "market_regime": "STRONG_TREND_UP",
-  "risk_level": "HIGH",
-  "breadth_score": 27,
-  "volatility_state": "HIGH_VOLATILITY",
+  "risk_level": "MEDIUM",
+  "breadth_score": 35,
+  "volatility_state": "NORMAL",
   "sector_leaders": [
-    "NBFC",
-    "Pharma"
+    "Pharma",
+    "Telecom"
   ],
   "sector_laggards": [
     "IT",
     "Agro"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.4,
-    "sideways": 0.24,
-    "bullish": 0.36
+    "bearish": 0.3,
+    "sideways": 0.23,
+    "bullish": 0.47
   }
 }

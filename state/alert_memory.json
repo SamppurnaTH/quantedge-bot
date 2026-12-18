@@ -1287,8 +1287,8 @@
         "volatility": "HIGH_VOLATILITY",
         "regime": "STRONG_TREND_UP"
       },
-      "resolved": false,
-      "resolved_date": null
+      "resolved": true,
+      "resolved_date": "2026-12-18"
     },
     {
       "date": "2026-12-17",
@@ -1317,8 +1317,8 @@
         "volatility": "HIGH_VOLATILITY",
         "regime": "STRONG_TREND_UP"
       },
-      "resolved": false,
-      "resolved_date": null
+      "resolved": true,
+      "resolved_date": "2026-12-18"
     },
     {
       "date": "2026-12-17",
@@ -1347,8 +1347,8 @@
         "volatility": "NORMAL",
         "regime": "STRONG_TREND_UP"
       },
-      "resolved": false,
-      "resolved_date": null
+      "resolved": true,
+      "resolved_date": "2026-12-18"
     }
   ],
   "last_updated": "2026-12-18"

@@ -2,19 +2,19 @@
   "date": "2026-12-18",
   "market_regime": "STRONG_TREND_UP",
   "risk_level": "MEDIUM",
-  "breadth_score": 35,
+  "breadth_score": 66,
   "volatility_state": "NORMAL",
   "sector_leaders": [
     "Pharma",
-    "Telecom"
+    "Metals"
   ],
   "sector_laggards": [
     "IT",
     "Agro"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.3,
-    "sideways": 0.23,
-    "bullish": 0.47
+    "bearish": 0.24,
+    "sideways": 0.22,
+    "bullish": 0.53
   }
 }

@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-18 09:19_
+_Generated: 2026-12-18 16:35_
 
 ---
 
@@ -7,31 +7,31 @@ _Generated: 2026-12-18 09:19_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.03% | -0.27% | STRONG CLOSE |
+| **Nifty 50** | +0.27% | +0.19% | ACCUMULATION |
 | **Bank Nifty** | +0.52% | — | — |
 
-- **Structural Summary:** *Institutional buying likely continued aggressively into the market close.*
-- **Advances:** 17 symbols  |  **Declines:** 31 symbols  |  **A/D Ratio:** 0.55
+- **Structural Summary:** *Strong intra-day rebound; buyers absorbed panic selling at lows.*
+- **Advances:** 32 symbols  |  **Declines:** 16 symbols  |  **A/D Ratio:** 2.00
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted WEAK BEARISH, Market closed NEUTRAL (Nifty -0.03%)
-- ✗ Opening Gap: Predicted Mild Gap Down / Flat, Actual open was GAP-DOWN (-0.27%)
+- ✗ Directional Bias: Predicted WEAK BEARISH, Market closed BULLISH (Nifty +0.27%)
+- ✗ Opening Gap: Predicted Mild Gap Down / Flat, Actual open was GAP-UP (+0.19%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
 - Yesterday's Forecast: *Neutral to Bullish Reversal Bias*
-- Today's Actual Nifty Change: -0.03%
+- Today's Actual Nifty Change: +0.27%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a STRONG CLOSE. Institutional buying likely continued aggressively into the market close.
-- **Breadth:** Advances/Declines stood at 17/31 with an A/D Ratio of 0.55.
-- **Smart Money:** Unusual volume detected in none.
-- **Weakness:** Breakout failures occurred in none.
+- **Price Action:** Market closed with a ACCUMULATION. Strong intra-day rebound; buyers absorbed panic selling at lows.
+- **Breadth:** Advances/Declines stood at 32/16 with an A/D Ratio of 2.00.
+- **Smart Money:** Unusual volume detected in BHARTIARTL.NS, BPCL.NS, CIPLA.NS, INDUSINDBK.NS, SUNPHARMA.NS.
+- **Weakness:** Breakout failures occurred in HINDALCO.NS.
 
 ---
 
@@ -39,11 +39,11 @@ _Generated: 2026-12-18 09:19_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **SUNPHARMA.NS** | SELL | ₹2042.60 | ₹2075.00 | +1.59% | +0.00R |
-| **APOLLOHOSP.NS** | SELL | ₹9576.50 | ₹9575.50 | -0.01% | +0.00R |
-| **CIPLA.NS** | SELL | ₹1523.00 | ₹1520.50 | -0.16% | +0.00R |
-| **EICHERMOT.NS** | SELL | ₹8460.00 | ₹8356.00 | -1.23% | +0.00R |
-| **DIVISLAB.NS** | SELL | ₹12920.00 | ₹12734.00 | -1.44% | +0.00R |
+| **SUNPHARMA.NS** | SELL | ₹2042.60 | ₹2170.80 | +6.28% | +0.00R |
+| **CIPLA.NS** | SELL | ₹1523.00 | ₹1589.50 | +4.37% | +0.00R |
+| **APOLLOHOSP.NS** | SELL | ₹9576.50 | ₹9628.00 | +0.54% | +0.00R |
+| **EICHERMOT.NS** | SELL | ₹8460.00 | ₹8411.00 | -0.58% | +0.00R |
+| **DIVISLAB.NS** | SELL | ₹12920.00 | ₹12655.00 | -2.05% | +0.00R |
 
 ---
 
@@ -67,6 +67,6 @@ _Generated: 2026-12-18 09:19_
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **47.2%** |
-| 🟡 Sideways / Range-Bound | **23.2%** |
-| 🔴 Bearish Continuation | **29.6%** |
+| 🟢 Bullish Continuation | **53.5%** |
+| 🟡 Sideways / Range-Bound | **22.2%** |
+| 🔴 Bearish Continuation | **24.3%** |

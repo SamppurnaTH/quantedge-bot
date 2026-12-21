@@ -1,21 +1,6 @@
 {
   "alerts": [
     {
-      "date": "2026-09-21",
-      "type": "CONSENSUS_SPLIT",
-      "label": "Model Consensus Split",
-      "severity": "CRITICAL",
-      "action": "Reduce active position sizing by 50% immediately.",
-      "value": {
-        "breadth": 62,
-        "consensus_pct": 40,
-        "volatility": "NORMAL",
-        "regime": "SIDEWAYS"
-      },
-      "resolved": true,
-      "resolved_date": "2026-09-22"
-    },
-    {
       "date": "2026-09-22",
       "type": "WEAK_BREADTH",
       "label": "Narrow Market Breadth",
@@ -1351,5 +1336,5 @@
       "resolved_date": "2026-12-18"
     }
   ],
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-21"
 }

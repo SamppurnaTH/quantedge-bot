@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-07-28",
-    "forecast": "Range-Bound Consolidation Likelihood Elevated",
-    "narrative": "Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.",
-    "probs": {
-      "BULLISH": 28.6,
-      "RANGE": 33.2,
-      "BEARISH": 38.1
-    },
-    "actual_change": 1.06,
-    "result": "FAILED",
-    "gap_match": false,
-    "breadth_match": false,
-    "scored_at": "2026-07-29 11:56"
-  },
-  {
     "date": "2026-07-29",
     "forecast": "Range-Bound Consolidation Likelihood Elevated",
     "narrative": "Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.",
@@ -1486,6 +1471,21 @@
   },
   {
     "date": "2026-12-18",
+    "forecast": "Neutral to Bullish Reversal Bias",
+    "narrative": "Subtle buyer absorption suggests a mild upward bias, though overall directional commitment is relatively low.",
+    "probs": {
+      "BULLISH": 53.5,
+      "RANGE": 22.2,
+      "BEARISH": 24.3
+    },
+    "actual_change": 0.27,
+    "result": "FAILED",
+    "gap_match": false,
+    "breadth_match": false,
+    "scored_at": "2026-12-21 10:17"
+  },
+  {
+    "date": "2026-12-21",
     "forecast": "Neutral to Bullish Reversal Bias",
     "narrative": "Subtle buyer absorption suggests a mild upward bias, though overall directional commitment is relatively low.",
     "probs": {

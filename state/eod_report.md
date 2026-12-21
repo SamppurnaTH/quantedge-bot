@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-18 16:35_
+_Generated: 2026-12-21 10:17_
 
 ---
 
@@ -30,8 +30,8 @@ _Generated: 2026-12-18 16:35_
 ## 🧠 Section 3 — What the Market Actually Did
 - **Price Action:** Market closed with a ACCUMULATION. Strong intra-day rebound; buyers absorbed panic selling at lows.
 - **Breadth:** Advances/Declines stood at 32/16 with an A/D Ratio of 2.00.
-- **Smart Money:** Unusual volume detected in BHARTIARTL.NS, BPCL.NS, CIPLA.NS, INDUSINDBK.NS, SUNPHARMA.NS.
-- **Weakness:** Breakout failures occurred in HINDALCO.NS.
+- **Smart Money:** Unusual volume detected in BHARTIARTL.NS, CIPLA.NS, SUNPHARMA.NS.
+- **Weakness:** Breakout failures occurred in none.
 
 ---
 

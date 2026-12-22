@@ -1,36 +1,6 @@
 {
   "alerts": [
     {
-      "date": "2026-09-22",
-      "type": "WEAK_BREADTH",
-      "label": "Narrow Market Breadth",
-      "severity": "WARNING",
-      "action": "Avoid index-momentum longs; focus on defensive leaders only.",
-      "value": {
-        "breadth": 39,
-        "consensus_pct": 45,
-        "volatility": "NORMAL",
-        "regime": "SIDEWAYS"
-      },
-      "resolved": true,
-      "resolved_date": "2026-09-23"
-    },
-    {
-      "date": "2026-09-22",
-      "type": "CONSENSUS_SPLIT",
-      "label": "Model Consensus Split",
-      "severity": "CRITICAL",
-      "action": "Reduce active position sizing by 50% immediately.",
-      "value": {
-        "breadth": 27,
-        "consensus_pct": 37,
-        "volatility": "NORMAL",
-        "regime": "SIDEWAYS"
-      },
-      "resolved": true,
-      "resolved_date": "2026-09-24"
-    },
-    {
       "date": "2026-09-23",
       "type": "CONSENSUS_SPLIT",
       "label": "Model Consensus Split",
@@ -1334,7 +1304,37 @@
       },
       "resolved": true,
       "resolved_date": "2026-12-18"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "CONSENSUS_SPLIT",
+      "label": "Model Consensus Split",
+      "severity": "CRITICAL",
+      "action": "Reduce active position sizing by 50% immediately.",
+      "value": {
+        "breadth": 22,
+        "consensus_pct": 39,
+        "volatility": "NORMAL",
+        "regime": "STRONG_TREND_UP"
+      },
+      "resolved": false,
+      "resolved_date": null
+    },
+    {
+      "date": "2026-12-22",
+      "type": "WEAK_BREADTH",
+      "label": "Narrow Market Breadth",
+      "severity": "WARNING",
+      "action": "Avoid index-momentum longs; focus on defensive leaders only.",
+      "value": {
+        "breadth": 22,
+        "consensus_pct": 39,
+        "volatility": "NORMAL",
+        "regime": "STRONG_TREND_UP"
+      },
+      "resolved": false,
+      "resolved_date": null
     }
   ],
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }

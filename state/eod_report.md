@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-22 09:57_
+_Generated: 2026-12-22 17:48_
 
 ---
 
@@ -7,30 +7,30 @@ _Generated: 2026-12-22 09:57_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.65% | +0.01% | RANGE-BOUND |
-| **Bank Nifty** | -1.57% | — | — |
+| **Nifty 50** | -0.38% | +0.03% | ACCUMULATION |
+| **Bank Nifty** | -0.27% | — | — |
 
-- **Structural Summary:** *Price trading in a narrow range.*
-- **Advances:** 11 symbols  |  **Declines:** 37 symbols  |  **A/D Ratio:** 0.30
+- **Structural Summary:** *Strong intra-day rebound; buyers absorbed panic selling at lows.*
+- **Advances:** 16 symbols  |  **Declines:** 32 symbols  |  **A/D Ratio:** 0.50
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted NEUTRAL, Market closed BEARISH (Nifty -0.65%)
-- ✓ Opening Gap: Predicted Flat Opening, Actual open was FLAT OPEN (+0.01%)
+- ✗ Directional Bias: Predicted NEUTRAL, Market closed BEARISH (Nifty -0.38%)
+- ✓ Opening Gap: Predicted Flat Opening, Actual open was FLAT OPEN (+0.03%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Neutral to Bullish Reversal Bias*
-- Today's Actual Nifty Change: -0.65%
+- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
+- Today's Actual Nifty Change: -0.38%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
-- **Breadth:** Advances/Declines stood at 11/37 with an A/D Ratio of 0.30.
-- **Smart Money:** Unusual volume detected in ADANIENT.NS, DRREDDY.NS.
+- **Price Action:** Market closed with a ACCUMULATION. Strong intra-day rebound; buyers absorbed panic selling at lows.
+- **Breadth:** Advances/Declines stood at 16/32 with an A/D Ratio of 0.50.
+- **Smart Money:** Unusual volume detected in none.
 - **Weakness:** Breakout failures occurred in none.
 
 ---
@@ -39,9 +39,9 @@ _Generated: 2026-12-22 09:57_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **APOLLOHOSP.NS** | SELL | ₹9628.00 | ₹9596.00 | -0.33% | +0.00R |
-| **SUNPHARMA.NS** | SELL | ₹2170.80 | ₹2160.00 | -0.50% | +0.00R |
-| **CIPLA.NS** | SELL | ₹1589.50 | ₹1525.60 | -4.02% | +0.00R |
+| **APOLLOHOSP.NS** | SELL | ₹9628.00 | ₹9611.50 | -0.17% | +0.00R |
+| **SUNPHARMA.NS** | SELL | ₹2170.80 | ₹2150.00 | -0.96% | +0.00R |
+| **CIPLA.NS** | SELL | ₹1589.50 | ₹1513.40 | -4.79% | +0.00R |
 
 ---
 
@@ -59,12 +59,12 @@ _Generated: 2026-12-22 09:57_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Range-Bound Consolidation Likelihood Elevated**
+> **Neutral to Bullish Reversal Bias**
 
-*Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.*
+*Subtle buyer absorption suggests a mild upward bias, though overall directional commitment is relatively low.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **38.5%** |
+| 🟢 Bullish Continuation | **46.8%** |
 | 🟡 Sideways / Range-Bound | **22.2%** |
-| 🔴 Bearish Continuation | **39.3%** |
+| 🔴 Bearish Continuation | **31.0%** |

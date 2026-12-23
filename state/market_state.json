@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "market_regime": "STRONG_TREND_UP",
   "risk_level": "MEDIUM",
   "breadth_score": 33,
@@ -13,8 +13,8 @@
     "Agro"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.31,
+    "bearish": 0.37,
     "sideways": 0.22,
-    "bullish": 0.47
+    "bullish": 0.41
   }
 }

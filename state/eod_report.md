@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-22 17:48_
+_Generated: 2026-12-23 09:44_
 
 ---
 
@@ -7,28 +7,28 @@ _Generated: 2026-12-22 17:48_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.38% | +0.03% | ACCUMULATION |
-| **Bank Nifty** | -0.27% | — | — |
+| **Nifty 50** | -0.65% | +0.01% | RANGE-BOUND |
+| **Bank Nifty** | -1.57% | — | — |
 
-- **Structural Summary:** *Strong intra-day rebound; buyers absorbed panic selling at lows.*
+- **Structural Summary:** *Price trading in a narrow range.*
 - **Advances:** 16 symbols  |  **Declines:** 32 symbols  |  **A/D Ratio:** 0.50
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted NEUTRAL, Market closed BEARISH (Nifty -0.38%)
-- ✓ Opening Gap: Predicted Flat Opening, Actual open was FLAT OPEN (+0.03%)
+- ✗ Directional Bias: Predicted NEUTRAL, Market closed BEARISH (Nifty -0.65%)
+- ✓ Opening Gap: Predicted Flat Opening, Actual open was FLAT OPEN (+0.01%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
-- Today's Actual Nifty Change: -0.38%
+- Yesterday's Forecast: *Neutral to Bullish Reversal Bias*
+- Today's Actual Nifty Change: -0.65%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a ACCUMULATION. Strong intra-day rebound; buyers absorbed panic selling at lows.
+- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
 - **Breadth:** Advances/Declines stood at 16/32 with an A/D Ratio of 0.50.
 - **Smart Money:** Unusual volume detected in none.
 - **Weakness:** Breakout failures occurred in none.
@@ -59,12 +59,12 @@ _Generated: 2026-12-22 17:48_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Neutral to Bullish Reversal Bias**
+> **Range-Bound Consolidation Likelihood Elevated**
 
-*Subtle buyer absorption suggests a mild upward bias, though overall directional commitment is relatively low.*
+*Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **46.8%** |
+| 🟢 Bullish Continuation | **40.6%** |
 | 🟡 Sideways / Range-Bound | **22.2%** |
-| 🔴 Bearish Continuation | **31.0%** |
+| 🔴 Bearish Continuation | **37.2%** |

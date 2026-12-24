@@ -2,19 +2,19 @@
   "date": "2026-12-24",
   "market_regime": "STRONG_TREND_UP",
   "risk_level": "MEDIUM",
-  "breadth_score": 47,
+  "breadth_score": 18,
   "volatility_state": "NORMAL",
   "sector_leaders": [
     "Pharma",
-    "Banking"
+    "Metals"
   ],
   "sector_laggards": [
-    "NBFC",
-    "Agro"
+    "Agro",
+    "Telecom"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.26,
-    "sideways": 0.21,
-    "bullish": 0.53
+    "bearish": 0.4,
+    "sideways": 0.22,
+    "bullish": 0.38
   }
 }

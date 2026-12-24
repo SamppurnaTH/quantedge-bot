@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-23 17:41_
+_Generated: 2026-12-24 09:59_
 
 ---
 
@@ -7,8 +7,8 @@ _Generated: 2026-12-23 17:41_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.14% | -0.60% | STRONG CLOSE |
-| **Bank Nifty** | +0.13% | — | — |
+| **Nifty 50** | +0.24% | -0.22% | STRONG CLOSE |
+| **Bank Nifty** | +0.40% | — | — |
 
 - **Structural Summary:** *Institutional buying likely continued aggressively into the market close.*
 - **Advances:** 23 symbols  |  **Declines:** 25 symbols  |  **A/D Ratio:** 0.92
@@ -17,12 +17,12 @@ _Generated: 2026-12-23 17:41_
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✓ Directional Bias: Predicted NEUTRAL, Market closed NEUTRAL (Nifty -0.14%)
-- ✗ Opening Gap: Predicted Flat Opening, Actual open was GAP-DOWN (-0.60%)
+- ✗ Directional Bias: Predicted NEUTRAL, Market closed BULLISH (Nifty +0.24%)
+- ✗ Opening Gap: Predicted Flat Opening, Actual open was GAP-DOWN (-0.22%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
-- Today's Actual Nifty Change: -0.14%
+- Yesterday's Forecast: *Neutral to Bullish Reversal Bias*
+- Today's Actual Nifty Change: +0.24%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---

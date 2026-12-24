@@ -1,21 +1,6 @@
 {
   "alerts": [
     {
-      "date": "2026-09-24",
-      "type": "WEAK_BREADTH",
-      "label": "Narrow Market Breadth",
-      "severity": "WARNING",
-      "action": "Avoid index-momentum longs; focus on defensive leaders only.",
-      "value": {
-        "breadth": 12,
-        "consensus_pct": 51,
-        "volatility": "NORMAL",
-        "regime": "SIDEWAYS"
-      },
-      "resolved": true,
-      "resolved_date": "2026-09-25"
-    },
-    {
       "date": "2026-09-25",
       "type": "CONSENSUS_SPLIT",
       "label": "Model Consensus Split",
@@ -1351,5 +1336,5 @@
       "resolved_date": "2026-12-23"
     }
   ],
-  "last_updated": "2026-12-23"
+  "last_updated": "2026-12-24"
 }

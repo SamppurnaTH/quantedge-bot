@@ -3,7 +3,51 @@
   "initial_capital": 100000,
   "cash": 91655.07395194315,
   "positions": {},
-  "pending_orders": {},
+  "pending_orders": {
+    "BHARTIARTL.NS": {
+      "symbol": "BHARTIARTL.NS",
+      "signal_date": "2026-12-24",
+      "signal_close": 1940.0,
+      "atr": 43.2,
+      "sl_mult": 2.0,
+      "shares": 5,
+      "regime": "STRONG_TREND_UP",
+      "score": 4,
+      "rsi": 34.97,
+      "confidence_score": 80,
+      "expected_r": 0.263,
+      "pattern_key": "STRONG_TREND_UP|RSI<35|S4|FALLING|NOCNDLE|SUPP|NOSPK",
+      "pattern_snapshot": {
+        "support_levels": [
+          1746.62,
+          1811.9,
+          1901.3
+        ],
+        "resistance_levels": [
+          1870.16,
+          1893.3,
+          1929.52
+        ],
+        "near_support": null,
+        "near_resistance": 1929.52,
+        "trend_channel": "FALLING",
+        "trend_strength": "STRONG",
+        "adx_value": 39.68,
+        "momentum": "BEARISH",
+        "macd_hist": -11.6535,
+        "bb_overbought": false,
+        "bb_oversold": true,
+        "channel_slope": -0.003146,
+        "channel_r2": 0.708,
+        "candlestick": [],
+        "rsi_divergence": null,
+        "volume_spike": false,
+        "pivot_high": 2146.3,
+        "pivot_low": 1930.6
+      },
+      "placed_at": "2026-12-28 21:18"
+    }
+  },
   "closed_trades": [
     {
       "symbol": "NTPC.NS",

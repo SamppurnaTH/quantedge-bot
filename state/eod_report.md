@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-28 11:01_
+_Generated: 2026-12-29 10:39_
 
 ---
 
@@ -7,30 +7,30 @@ _Generated: 2026-12-28 11:01_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | +0.44% | +0.00% | STRONG CLOSE |
-| **Bank Nifty** | +0.66% | — | — |
+| **Nifty 50** | -0.46% | +0.04% | RANGE-BOUND |
+| **Bank Nifty** | -0.86% | — | — |
 
-- **Structural Summary:** *Institutional buying likely continued aggressively into the market close.*
-- **Advances:** 38 symbols  |  **Declines:** 10 symbols  |  **A/D Ratio:** 3.80
+- **Structural Summary:** *Price trading in a narrow range.*
+- **Advances:** 14 symbols  |  **Declines:** 34 symbols  |  **A/D Ratio:** 0.41
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted NEUTRAL, Market closed BULLISH (Nifty +0.44%)
-- ✓ Opening Gap: Predicted Flat Opening, Actual open was FLAT OPEN (+0.00%)
+- ✗ Directional Bias: Predicted NEUTRAL, Market closed BEARISH (Nifty -0.46%)
+- ✓ Opening Gap: Predicted Flat Opening, Actual open was FLAT OPEN (+0.04%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Range-Bound Consolidation Likelihood Elevated*
-- Today's Actual Nifty Change: +0.44%
+- Yesterday's Forecast: *Bullish Continuation Likelihood Elevated*
+- Today's Actual Nifty Change: -0.46%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a STRONG CLOSE. Institutional buying likely continued aggressively into the market close.
-- **Breadth:** Advances/Declines stood at 38/10 with an A/D Ratio of 3.80.
-- **Smart Money:** Unusual volume detected in DRREDDY.NS, ITC.NS.
+- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
+- **Breadth:** Advances/Declines stood at 14/34 with an A/D Ratio of 0.41.
+- **Smart Money:** Unusual volume detected in TATACONSUM.NS.
 - **Weakness:** Breakout failures occurred in none.
 
 ---
@@ -39,9 +39,7 @@ _Generated: 2026-12-28 11:01_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **SUNPHARMA.NS** | SELL | ₹2170.80 | ₹2149.00 | -1.00% | +0.00R |
-| **APOLLOHOSP.NS** | SELL | ₹9628.00 | ₹9483.50 | -1.50% | +0.00R |
-| **CIPLA.NS** | SELL | ₹1589.50 | ₹1538.90 | -3.18% | +0.00R |
+| **BHARTIARTL.NS** | BUY | ₹1940.00 | ₹1954.00 | +0.72% | +0.16R |
 
 ---
 
@@ -59,12 +57,12 @@ _Generated: 2026-12-28 11:01_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Bullish Continuation Likelihood Elevated**
+> **Neutral to Bullish Reversal Bias**
 
-*Technical metrics indicate positive upward momentum has a high probability of follow-through, though opening prints remain subject to global indices.*
+*Subtle buyer absorption suggests a mild upward bias, though overall directional commitment is relatively low.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **59.7%** |
-| 🟡 Sideways / Range-Bound | **21.0%** |
-| 🔴 Bearish Continuation | **19.3%** |
+| 🟢 Bullish Continuation | **42.2%** |
+| 🟡 Sideways / Range-Bound | **23.5%** |
+| 🔴 Bearish Continuation | **34.3%** |

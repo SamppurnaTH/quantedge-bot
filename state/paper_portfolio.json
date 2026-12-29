@@ -1,16 +1,10 @@
 {
   "version": 2,
   "initial_capital": 100000,
-  "cash": 91655.07395194315,
-  "positions": {},
-  "pending_orders": {
+  "cash": 81944.24530220414,
+  "positions": {
     "BHARTIARTL.NS": {
       "symbol": "BHARTIARTL.NS",
-      "signal_date": "2026-12-24",
-      "signal_close": 1940.0,
-      "atr": 43.2,
-      "sl_mult": 2.0,
-      "shares": 5,
       "regime": "STRONG_TREND_UP",
       "score": 4,
       "rsi": 34.97,
@@ -45,9 +39,22 @@
         "pivot_high": 2146.3,
         "pivot_low": 1930.6
       },
-      "placed_at": "2026-12-28 21:18"
+      "atr": 43.2,
+      "shares": 5,
+      "entry_price": 1939.8379244384764,
+      "quoted_price": 1937.9000244140625,
+      "current_price": 1954.0,
+      "stop_loss": 1853.44,
+      "take_profit": 2112.64,
+      "initial_risk": 86.40000000000009,
+      "entry_date": "2026-12-28",
+      "signal_date": "2026-12-24",
+      "last_bar_date": "2026-12-29",
+      "bars_held": 2,
+      "entry_costs": 11.64
     }
   },
+  "pending_orders": {},
   "closed_trades": [
     {
       "symbol": "NTPC.NS",
@@ -131,6 +138,10 @@
     {
       "date": "2026-11-16",
       "equity": 91655.07
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 91714.25
     }
   ],
   "last_exit": {

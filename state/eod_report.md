@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-30 10:28_
+_Generated: 2026-12-30 18:12_
 
 ---
 
@@ -7,31 +7,31 @@ _Generated: 2026-12-30 10:28_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | -0.46% | +0.04% | RANGE-BOUND |
-| **Bank Nifty** | -0.86% | — | — |
+| **Nifty 50** | -0.78% | +0.19% | RANGE-BOUND |
+| **Bank Nifty** | -0.31% | — | — |
 
 - **Structural Summary:** *Price trading in a narrow range.*
-- **Advances:** 14 symbols  |  **Declines:** 34 symbols  |  **A/D Ratio:** 0.41
+- **Advances:** 22 symbols  |  **Declines:** 26 symbols  |  **A/D Ratio:** 0.85
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted NEUTRAL, Market closed BEARISH (Nifty -0.46%)
-- ✓ Opening Gap: Predicted Flat Opening, Actual open was FLAT OPEN (+0.04%)
+- ✗ Directional Bias: Predicted NEUTRAL, Market closed BEARISH (Nifty -0.78%)
+- ✗ Opening Gap: Predicted Flat Opening, Actual open was GAP-UP (+0.19%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
 - Yesterday's Forecast: *Neutral to Bullish Reversal Bias*
-- Today's Actual Nifty Change: -0.46%
+- Today's Actual Nifty Change: -0.78%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
 - **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
-- **Breadth:** Advances/Declines stood at 14/34 with an A/D Ratio of 0.41.
-- **Smart Money:** Unusual volume detected in TATACONSUM.NS.
-- **Weakness:** Breakout failures occurred in none.
+- **Breadth:** Advances/Declines stood at 22/26 with an A/D Ratio of 0.85.
+- **Smart Money:** Unusual volume detected in BAJFINANCE.NS, DIVISLAB.NS, GRASIM.NS, HINDALCO.NS, TATACONSUM.NS.
+- **Weakness:** Breakout failures occurred in BAJAJ-AUTO.NS, TECHM.NS.
 
 ---
 
@@ -39,7 +39,7 @@ _Generated: 2026-12-30 10:28_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **BHARTIARTL.NS** | BUY | ₹1940.00 | ₹1954.00 | +0.72% | +0.16R |
+| **BHARTIARTL.NS** | BUY | ₹1940.00 | ₹1957.00 | +0.88% | +0.20R |
 
 ---
 
@@ -63,6 +63,6 @@ _Generated: 2026-12-30 10:28_
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **42.2%** |
-| 🟡 Sideways / Range-Bound | **23.5%** |
-| 🔴 Bearish Continuation | **34.3%** |
+| 🟢 Bullish Continuation | **43.1%** |
+| 🟡 Sideways / Range-Bound | **22.2%** |
+| 🔴 Bearish Continuation | **34.7%** |

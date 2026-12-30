@@ -2,19 +2,19 @@
   "date": "2026-12-30",
   "market_regime": "STRONG_TREND_UP",
   "risk_level": "MEDIUM",
-  "breadth_score": 29,
+  "breadth_score": 45,
   "volatility_state": "NORMAL",
   "sector_leaders": [
     "Pharma",
-    "Banking"
+    "Consumer"
   ],
   "sector_laggards": [
-    "IT",
+    "FMCG",
     "Agro"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.34,
-    "sideways": 0.23,
-    "bullish": 0.42
+    "bearish": 0.35,
+    "sideways": 0.22,
+    "bullish": 0.43
   }
 }

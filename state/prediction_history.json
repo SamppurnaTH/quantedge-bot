@@ -1486,12 +1486,12 @@
   },
   {
     "date": "2026-12-31",
-    "forecast": "Neutral to Bullish Reversal Bias",
-    "narrative": "Subtle buyer absorption suggests a mild upward bias, though overall directional commitment is relatively low.",
+    "forecast": "Bullish Continuation Likelihood Elevated",
+    "narrative": "Technical metrics indicate positive upward momentum has a high probability of follow-through, though opening prints remain subject to global indices.",
     "probs": {
-      "BULLISH": 43.1,
-      "RANGE": 22.2,
-      "BEARISH": 34.7
+      "BULLISH": 60.6,
+      "RANGE": 19.7,
+      "BEARISH": 19.7
     }
   }
 ]

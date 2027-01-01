@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-08-07",
-    "forecast": "Range-Bound Consolidation Likelihood Elevated",
-    "narrative": "Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.",
-    "probs": {
-      "BULLISH": 35.6,
-      "RANGE": 32.2,
-      "BEARISH": 32.2
-    },
-    "actual_change": 0.05,
-    "result": "FAILED",
-    "gap_match": false,
-    "breadth_match": false,
-    "scored_at": "2026-08-10 11:00"
-  },
-  {
     "date": "2026-08-10",
     "forecast": "Range-Bound Consolidation Likelihood Elevated",
     "narrative": "Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.",
@@ -1492,6 +1477,21 @@
       "BULLISH": 60.6,
       "RANGE": 19.7,
       "BEARISH": 19.7
+    },
+    "actual_change": -0.14,
+    "result": "FAILED",
+    "gap_match": false,
+    "breadth_match": false,
+    "scored_at": "2027-01-01 10:51"
+  },
+  {
+    "date": "2027-01-01",
+    "forecast": "Range-Bound Consolidation Likelihood Elevated",
+    "narrative": "Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.",
+    "probs": {
+      "BULLISH": 41.2,
+      "RANGE": 24.2,
+      "BEARISH": 34.6
     }
   }
 ]

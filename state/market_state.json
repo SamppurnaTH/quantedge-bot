@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "market_regime": "STRONG_TREND_UP",
   "risk_level": "MEDIUM",
-  "breadth_score": 64,
+  "breadth_score": 35,
   "volatility_state": "NORMAL",
   "sector_leaders": [
     "Auto",
-    "Energy/Infra"
+    "Telecom"
   ],
   "sector_laggards": [
-    "Agro",
-    "FMCG"
+    "Metals",
+    "Agro"
   ],
   "tomorrow_outlook": {
-    "bearish": 0.2,
-    "sideways": 0.2,
-    "bullish": 0.61
+    "bearish": 0.35,
+    "sideways": 0.24,
+    "bullish": 0.41
   }
 }

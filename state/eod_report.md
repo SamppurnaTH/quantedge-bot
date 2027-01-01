@@ -1,5 +1,5 @@
 # 🌇 QuantEdge Intelligence Audit — End-of-Day Analysis
-_Generated: 2026-12-31 18:21_
+_Generated: 2027-01-01 10:51_
 
 ---
 
@@ -7,30 +7,30 @@ _Generated: 2026-12-31 18:21_
 
 | Index | Session Change | Opening Gap | Structure |
 | :--- | :--- | :--- | :--- |
-| **Nifty 50** | +0.92% | +0.14% | STRONG CLOSE |
-| **Bank Nifty** | +0.49% | — | — |
+| **Nifty 50** | -0.14% | -0.41% | RANGE-BOUND |
+| **Bank Nifty** | -0.19% | — | — |
 
-- **Structural Summary:** *Institutional buying likely continued aggressively into the market close.*
-- **Advances:** 31 symbols  |  **Declines:** 17 symbols  |  **A/D Ratio:** 1.82
+- **Structural Summary:** *Price trading in a narrow range.*
+- **Advances:** 17 symbols  |  **Declines:** 31 symbols  |  **A/D Ratio:** 0.55
 
 ---
 
 ## 🎯 Section 2 — Pre-Market Prediction Audit
 
-- ✗ Directional Bias: Predicted NEUTRAL, Market closed BULLISH (Nifty +0.92%)
-- ✗ Opening Gap: Predicted Flat Opening, Actual open was GAP-UP (+0.14%)
+- ✓ Directional Bias: Predicted NEUTRAL, Market closed NEUTRAL (Nifty -0.14%)
+- ✗ Opening Gap: Predicted Flat Opening, Actual open was GAP-DOWN (-0.41%)
 
 **Yesterday's EOD Prediction Score:** ❌ FAILED
-- Yesterday's Forecast: *Neutral to Bullish Reversal Bias*
-- Today's Actual Nifty Change: +0.92%
+- Yesterday's Forecast: *Bullish Continuation Likelihood Elevated*
+- Today's Actual Nifty Change: -0.14%
 - **Cumulative Model Accuracy: 0.0%** (0/100 scored predictions)
 
 ---
 
 ## 🧠 Section 3 — What the Market Actually Did
-- **Price Action:** Market closed with a STRONG CLOSE. Institutional buying likely continued aggressively into the market close.
-- **Breadth:** Advances/Declines stood at 31/17 with an A/D Ratio of 1.82.
-- **Smart Money:** Unusual volume detected in none.
+- **Price Action:** Market closed with a RANGE-BOUND. Price trading in a narrow range.
+- **Breadth:** Advances/Declines stood at 17/31 with an A/D Ratio of 0.55.
+- **Smart Money:** Unusual volume detected in EICHERMOT.NS.
 - **Weakness:** Breakout failures occurred in none.
 
 ---
@@ -39,7 +39,7 @@ _Generated: 2026-12-31 18:21_
 
 | Symbol | Signal | Morning Close | EOD Close | Change % | R-Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **BHARTIARTL.NS** | BUY | ₹1940.00 | ₹1962.00 | +1.13% | +0.25R |
+| **BHARTIARTL.NS** | BUY | ₹1940.00 | ₹1963.10 | +1.19% | +0.27R |
 
 ---
 
@@ -57,12 +57,12 @@ _Generated: 2026-12-31 18:21_
 
 ## 🔮 Section 6 — Tomorrow's Early Probability Map
 
-> **Bullish Continuation Likelihood Elevated**
+> **Range-Bound Consolidation Likelihood Elevated**
 
-*Technical metrics indicate positive upward momentum has a high probability of follow-through, though opening prints remain subject to global indices.*
+*Equally balanced internal breadth vectors suggest higher probability of a standard range-bound consolidation day.*
 
 | Scenario | Model Probability |
 | :--- | :--- |
-| 🟢 Bullish Continuation | **60.6%** |
-| 🟡 Sideways / Range-Bound | **19.7%** |
-| 🔴 Bearish Continuation | **19.7%** |
+| 🟢 Bullish Continuation | **41.2%** |
+| 🟡 Sideways / Range-Bound | **24.2%** |
+| 🔴 Bearish Continuation | **34.6%** |
